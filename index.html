@@ -3,16 +3,39 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Grain gradient lab</title>
-<meta name="claude:search" content="An interactive lab for building grainy, banded color gradients with CSS linear gradients and an SVG noise filter, with no image files. Pick a gradient from the library, edit its color stops, set it into pills, columns, circles, or rings, tune grain, dot screens, and fine lines, then copy the CSS, the SVG filter, or the whole library as CSS variables. Shows a strip of small swatches, one large grainy preview, and a control panel. Also called a noise gradient generator or grainy gradient tool.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<title>Gradient Lab: grainy gradients and wallpapers in CSS</title>
+<meta name="description" content="Build grainy, banded gradient compositions from CSS gradients and one SVG noise filter, with no image files. Shape them into pills, columns, circles, or rings, then copy the CSS or download an iPhone or Mac wallpaper.">
+<link rel="canonical" href="https://plasticmind.com/labs/gradient-lab/">
+<meta name="author" content="Jesse Gardner">
+<meta name="theme-color" content="#f7f5f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1a17" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Plasticmind Labs">
+<meta property="og:url" content="https://plasticmind.com/labs/gradient-lab/">
+<meta property="og:title" content="Gradient Lab: grainy gradients and wallpapers in CSS">
+<meta property="og:description" content="Build grainy, banded gradient compositions from CSS gradients and one SVG noise filter, with no image files. Shape them into pills, columns, circles, or rings, then copy the CSS or download an iPhone or Mac wallpaper.">
+<meta property="og:image" content="https://plasticmind.com/labs/gradient-lab/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A grainy gradient composition of rounded columns next to the Gradient Lab controls.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gradient Lab: grainy gradients and wallpapers in CSS">
+<meta name="twitter:description" content="Build grainy, banded gradient compositions from CSS gradients and one SVG noise filter, with no image files. Shape them into pills, columns, circles, or rings, then copy the CSS or download an iPhone or Mac wallpaper.">
+<meta name="twitter:image" content="https://plasticmind.com/labs/gradient-lab/og.jpg">
+<meta name="twitter:image:alt" content="A grainy gradient composition of rounded columns next to the Gradient Lab controls.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/instrument-sans-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* Layout idea: the artwork on the left at poster proportions, one control column on the right; stacks on narrow screens. */
-:root{--bg:#eeeef1;--panel:#fff;--ink:#16161d;--muted:#5a5a68;--line:#d3d3dc;--accent:#3b2fe0;
-  --display:"Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;--body:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101014;--panel:#1a1a21;--ink:#ececf2;--muted:#a3a3b3;--line:#32323d;--accent:#a49cff;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#101014;--panel:#1a1a21;--ink:#ececf2;--muted:#a3a3b3;--line:#32323d;--accent:#a49cff;color-scheme:dark}
+/* Type and color follow plasticmind.com: Newsreader for headings, Instrument Sans for the interface, Roboto Mono for code,
+   on the site's warm grays with its cobalt blue as the accent. The fonts are the site's own latin subsets, in fonts/. */
+@font-face{font-family:"Newsreader";font-style:normal;font-weight:400 700;font-display:swap;src:url("fonts/newsreader-normal-latin.woff2") format("woff2")}
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url("fonts/instrument-sans-normal-latin.woff2") format("woff2")}
+@font-face{font-family:"Roboto Mono";font-style:normal;font-weight:400 700;font-display:swap;src:url("fonts/roboto-mono-normal-latin.woff2") format("woff2")}
+:root{--bg:oklch(96.5% .007 80.7);--panel:#fff;--ink:oklch(21.5% .007 78.2);--muted:oklch(47% .014 79.7);--line:oklch(87% .013 82.4);--accent:oklch(50.7% .16 262.3);
+  --display:"Newsreader",Georgia,"Times New Roman",serif;--body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"Roboto Mono",ui-monospace,"SF Mono",Menlo,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:oklch(18.9% .009 75.1);--panel:oklch(23.8% .011 73.4);--ink:oklch(93.6% .015 80.7);--muted:oklch(70.9% .019 78.2);--line:oklch(33.2% .014 76.4);--accent:oklch(66.2% .179 264.6);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:oklch(18.9% .009 75.1);--panel:oklch(23.8% .011 73.4);--ink:oklch(93.6% .015 80.7);--muted:oklch(70.9% .019 78.2);--line:oklch(33.2% .014 76.4);--accent:oklch(66.2% .179 264.6);color-scheme:dark}
 *{box-sizing:border-box}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:400 15px/1.5 var(--body)}
@@ -29,8 +52,17 @@ button,input,select{font:inherit;color:inherit}
 <style>
 .wrap{max-width:1180px;margin:0 auto;padding:20px 20px 48px}
 header{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline;justify-content:space-between;margin-bottom:16px}
-h1{font-size:26px;letter-spacing:-.01em}
-header p{margin:0;color:var(--muted);max-width:60ch;font-size:14px}
+h1{font-size:30px;font-weight:600;letter-spacing:-.015em;line-height:1.1}
+/* Site chrome: a way back to Labs above the title, and the credits under the lab */
+.crumb{display:flex;justify-content:space-between;gap:12px;margin:0 0 10px;font-size:14px}
+.crumb a,.foot a{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px;text-decoration-thickness:1px}
+.crumb a:hover,.foot a:hover{text-decoration-color:currentColor}
+.crumb a:first-child{color:var(--muted);text-decoration:none}
+.crumb a:first-child:hover{color:var(--ink)}
+.foot{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.foot p{margin:0}
+.foot .made{font:400 17px/1.4 var(--display);color:var(--ink)}
+header p{margin:0;color:var(--muted);max-width:60ch;font-size:14px;text-wrap:pretty}
 .lab{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:24px;align-items:start}
 .btn{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:6px 12px;cursor:pointer}
 .btn:hover:not(:disabled){border-color:var(--ink)}
@@ -46,13 +78,18 @@ header p{margin:0;color:var(--muted);max-width:60ch;font-size:14px}
   .wrap{padding:12px 14px 40px}
   header p{display:none}
   header{margin-bottom:8px}
-  h1{font-size:20px}
+  h1{font-size:22px}
+  .crumb{margin-bottom:6px;font-size:13px}
   .lab{grid-template-columns:minmax(0,1fr);gap:14px}
 }
 </style>
 <div class="wrap">
+<nav class="crumb" aria-label="Plasticmind">
+  <a href="https://plasticmind.com/labs/">&larr; Plasticmind Labs</a>
+  <a href="https://github.com/plasticmind/gradient-lab">Source on GitHub</a>
+</nav>
 <header>
-  <h1>Grain gradient lab</h1>
+  <h1>Gradient Lab</h1>
   <p>CSS gradients for the color and the shapes, one SVG filter for the texture. No image files.</p>
 </header>
 
@@ -265,6 +302,10 @@ pre{margin:0;padding:12px;background:var(--bg);border:1px solid var(--line);bord
 
 </div>
 </div>
+<footer class="foot">
+  <p class="made">Built by <a href="https://plasticmind.com/">Plasticmind</a> + <a href="https://claude.ai/">Claude</a>.</p>
+  <p>A <a href="https://plasticmind.com/labs/">Plasticmind Labs</a> experiment. <a href="https://github.com/plasticmind/gradient-lab">Source on GitHub</a>.</p>
+</footer>
 </div>
 
 <script>
@@ -790,20 +831,20 @@ async function renderWallpaper(W,H,dpr,room){
   /* Scatter is set in pixels, so scale it with the layout or a big screen gets a hairline of it */
   const k=Math.min(w,h)/Math.max(1,Math.min(pv.clientWidth,pv.clientHeight));
   const filter=filterMarkup(k).match(/<filter[\s\S]*<\/filter>/)[0];
-  const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+w+' '+h+'"><defs>'+filter+'</defs>'+
-    '<foreignObject x="0" y="0" width="'+w+'" height="'+h+'">'+new XMLSerializer().serializeToString(host)+'</foreignObject></svg>';
+  /* Scale up with a CSS transform inside the foreignObject, not with the SVG viewBox: Safari ignores the viewBox for
+     foreignObject content and would draw the art at 1x in the corner of a 2x or 3x canvas. */
+  const scaled=document.createElement('div');
+  Object.assign(scaled.style,{width:w+'px',height:h+'px',transform:'scale('+dpr+')',transformOrigin:'0 0'});
+  scaled.appendChild(host);
+  const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'"><defs>'+filter+'</defs>'+
+    '<foreignObject x="0" y="0" width="'+W+'" height="'+H+'">'+new XMLSerializer().serializeToString(scaled)+'</foreignObject></svg>';
   const img=new Image();
   await new Promise((ok,no)=>{img.onload=ok;img.onerror=()=>no(new Error('render'));img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)});
   const c=document.createElement('canvas'); c.width=W; c.height=H;
   c.getContext('2d').drawImage(img,0,0,W,H);
   return new Promise((ok,no)=>c.toBlob(b=>b?ok(b):no(new Error('encode')),'image/jpeg',.93));
 }
-const inClaude=!!(window.claude&&window.claude.use);
-const downloadsReady=inClaude?window.claude.use('downloads').catch(()=>null):Promise.resolve(null);
-async function saveFile(blob,filename){
-  const d=await downloadsReady;
-  if(d){await d.save({filename,data:blob});return}
-  if(inClaude) throw {code:'unavailable'};
+function saveFile(blob,filename){
   const a=document.createElement('a'), url=URL.createObjectURL(blob);
   a.href=url; a.download=filename; document.body.appendChild(a); a.click(); a.remove();
   setTimeout(()=>URL.revokeObjectURL(url),20000);
@@ -958,12 +999,10 @@ function wire(){
     await new Promise(r=>setTimeout(r,60));
     try{
       const blob=phone?await renderWallpaper(1320,2868,3,state.wall.phone):await renderWallpaper(5120,2880,2,state.wall.mac);
-      await saveFile(blob,'grain-gradient-'+(phone?'iphone':'mac')+'.jpg');
+      saveFile(blob,'gradient-lab-'+(phone?'iphone':'mac')+'.jpg');
       msg('Saved the '+(phone?'iPhone':'Mac')+' wallpaper, '+(blob.size/1048576).toFixed(1)+' MB.');
     }catch(e){
-      msg(e&&e.code==='declined'?'Download canceled.'
-        :e&&e.code?'Downloads are not available in this view. Open the page in a browser to save the wallpaper.'
-        :'This browser could not render the wallpaper. Chrome and Edge are known to work.');
+      msg('This browser could not render the wallpaper. Chrome, Edge, and Safari are known to work.');
     }
     busy=false;
   }
@@ -995,7 +1034,6 @@ function wire(){
   $('saveLink').addEventListener('click',async()=>{
     const hash=makeHash(), msg=t=>{$('linkMsg').textContent=t;setTimeout(()=>{$('linkMsg').textContent=''},8000)};
     state.appliedHash=hash; location.hash=hash;
-    if(inClaude){msg('These settings are now part of this page\'s link. Copy the link from the address bar or from Share to keep it.');return}
     try{await navigator.clipboard.writeText(location.href);msg('Link copied. Opening it brings back this exact piece.')}
     catch(e){msg('These settings are now in the address bar. Copy the link from there.')}
   });
@@ -1074,9 +1112,29 @@ function start(d){
   const h=location.hash.slice(1); if(h&&h!==state.appliedHash) applyHash(h);
   sync();library();
 }
-const hot=window.claude&&window.claude.hot;
-if(hot&&hot.snapshot) hot.snapshot(()=>state);
-if(hot&&hot.ready) hot.ready(start); else start((hot&&hot.data)||{});
+/* ---------- saved between visits ---------- */
+/* The library and settings stay in this browser. start() checks every setting it reads; the library is checked here,
+   so a damaged entry falls back to the defaults instead of breaking the page. */
+const STORE='gradient-lab';
+const okList=l=>Array.isArray(l)&&l.length>0&&l.length<=500&&l.every(g=>Array.isArray(g)&&g.length>=2&&g.length<=40&&
+  g.every(t=>t&&/^#[0-9a-f]{6}$/i.test(t.c)&&typeof t.p==='number'&&t.p>=0&&t.p<=100));
+function loadSaved(){
+  try{
+    const d=JSON.parse(localStorage.getItem(STORE)||'null');
+    if(!d||typeof d!=='object') return {};
+    if(!okList(d.list)){delete d.list;delete d.names;delete d.sel}
+    if(d.names&&!(Array.isArray(d.names)&&d.names.every(n=>typeof n==='string'&&n.length<=60))) delete d.names;
+    for(const k of ['tex','shape','wall']) if(d[k]!==undefined&&(typeof d[k]!=='object'||d[k]===null)) delete d[k];
+    return d;
+  }catch(e){return {}}
+}
+let saveTimer=0;
+function save(){try{localStorage.setItem(STORE,JSON.stringify(state))}catch(e){}}
+const saveSoon=()=>{clearTimeout(saveTimer);saveTimer=setTimeout(save,400)};
+start(loadSaved());
+['input','change','click','pointerup'].forEach(t=>document.addEventListener(t,saveSoon,true));
+addEventListener('pagehide',save);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')save()});
 })();
 </script>
 </body>
