@@ -21,13 +21,95 @@ Your library and settings stay in your browser's local storage. Nothing is sent 
 
 ## Run it locally
 
-The whole lab is `index.html`, with its fonts in `fonts/`. There's no build step. Serve the folder with any static server, then open the page:
+The lab is `index.html`, which imports its drawing code from `src/` as JavaScript modules, with its fonts in `fonts/`. There's no build step. Serve the folder with any static server, then open the page:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Open `http://localhost:8000/`. Opening the file directly from disk also works, but some browsers block clipboard access on `file://` pages.
+Open `http://localhost:8000/`. Browsers don't load modules from `file://` pages, so opening `index.html` straight from disk shows the page without the art.
+
+## Use it in your own code
+
+The gradients, the grain, the shapes, and the Save to link format are a package, `@plasticmind/gradient-lab`. It's plain JavaScript modules with no dependencies and no build step. Until it's on npm, install it from GitHub, at a branch or a tag:
+
+```bash
+npm install github:plasticmind/gradient-lab#main
+```
+
+### Draw a saved link
+
+To redraw a piece from a Gradient Lab link, decode the hash, put the grain filter in the page once, and compose the piece into a positioned element with a size:
+
+```js
+import { decodeLink, grainFilter, compose } from '@plasticmind/gradient-lab';
+
+const piece = decodeLink(new URL(link).hash);  // null if it isn't a Gradient Lab link
+if (piece) {
+  document.body.insertAdjacentHTML('beforeend', grainFilter(piece.tex));
+  compose(document.querySelector('#art'), { shape: piece.shape, tex: piece.tex, colors: piece.colors });
+}
+```
+
+`compose()` fills in defaults for any setting the link leaves out. It draws the Plasticmind mark only when you pass `mark: true`. The element needs `position: relative` (or any other position but `static`) and a width and height.
+
+### Add grain to your own element
+
+The grain is one SVG filter. Any element with a background can use it:
+
+```js
+import { stops, gradientCss, grainFilter } from '@plasticmind/gradient-lab';
+
+document.body.insertAdjacentHTML('beforeend', grainFilter({ grain: 0.5, scatter: 30 }, { id: 'paper' }));
+const card = document.querySelector('.card');
+card.style.background = gradientCss(stops('#ff7a2e', 0, '#1f5fe0', 100));
+card.style.filter = 'url(#paper)';
+```
+
+### What it exports
+
+You can import everything from `@plasticmind/gradient-lab`, or one module from a subpath such as `@plasticmind/gradient-lab/link`. A gradient is an array of stops, each `{ c: '#rrggbb', p: 0 to 100 }`. Shape and texture settings are plain objects; the defaults list every key.
+
+- **`/link`**, the Save to link format:
+  - `decodeLink(hash)` returns `{ shape, tex, gradients, colors, view, mark, wall }`, or `null`. It accepts the hash with or without `#`. A value that the lab's controls wouldn't accept is left out, and numbers are clamped to their control's range, so merge the result over your own settings.
+  - `encodeLink({ shape, tex, colors, view, mark, wall })` returns the hash the lab's Save to link button makes, without `#`.
+  - `packStops(gradient)` and `unpackStops(string)` convert one gradient to and from the compact form a link carries.
+- **`/grain`**, the texture:
+  - `grainFilter(tex, { id = 'grain', scale = 1 })` returns the filter as a hidden `<svg>` string. `scale` multiplies the scatter, for drawing a piece larger than you designed it.
+  - `screenMasks({ shape, tex })` returns the mask layers for the fine-line screen and the fade to ground.
+  - `dotScreenStyle(tex)` returns the styles for the dot screen layer.
+- **`/shapes`**, the composition:
+  - `compose(element, { shape, tex, colors, mark = false, filterId = 'grain' }, room)` replaces the element's contents with the piece. `colors` holds one gradient per shape; shapes past the end of the list reuse it from the start. `room` is for wallpapers; leave it out to fill the element.
+  - `shapeCount(shape)` says how many shapes, so how many gradients, a composition uses.
+  - `circleDims(shape)`, `ASPECT`, and `SQUIRCLE` describe circle grids, proportions, and squircle support.
+- **`/gradients`**, the library and its CSS:
+  - `defaultGradients()` returns a fresh copy of the 49 defaults, named in the same order by `GRADIENT_NAMES`. `gridGradients()`, `posterGradients()`, and `printGradients()` return the three sets they're made of, and `PRINT_COLORS` holds the print palette.
+  - `stops(color, position, ...)` builds a gradient from pairs, and `sortStops(gradient)` sorts one by position.
+  - `gradientCss(gradient, { direction = 'to bottom', space = 'srgb' })` returns a `linear-gradient()`.
+  - `fillStyle(gradient, { shape, tex }, i, n)` returns the background styles for shape `i` of `n`, with the shape's fill type, color shift, and conic seam.
+- **`/settings`**, the settings themselves:
+  - `SHAPE_DEFAULTS`, `TEXTURE_DEFAULTS`, and `WALL_DEFAULTS` hold every setting's default.
+  - `TEXTURE_PRESETS` holds the five texture buttons: scatter, stipple, dots, lines, and smooth.
+  - `SHAPE_FIELDS`, `COLOR_FIELDS`, and `TEXTURE_FIELDS` describe each setting's control: its label, type, and limits or options. `BLENDS` lists the blend modes.
+
+`compose()` needs a browser. Everything else also runs in Node.js.
+
+## Test it
+
+```bash
+npm ci
+npm test                 # the modules and the Save to link format, in Node.js
+npm run test:browser     # opens old saved links in the lab, in headless Chromium
+```
+
+The browser test needs Playwright's Chromium: `npx playwright-core install chromium-headless-shell`. Set `PW_SINGLE_PROCESS=1` where a sandbox stops Chromium from starting its helper processes.
+
+`test/fixtures/links.json` holds 20 Save to link URLs made by the lab before its code moved into `src/`, with the piece each one opened to. To check that a change leaves the lab looking the same, compare it with an earlier copy. The script screenshots both at desktop and phone widths, and compares the Export tab's code and wallpaper files:
+
+```bash
+git worktree add ../gradient-lab-before main
+npm run compare -- ../gradient-lab-before . .shots
+```
 
 ## Browser support
 

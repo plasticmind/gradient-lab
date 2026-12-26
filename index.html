@@ -308,114 +308,16 @@ pre{margin:0;padding:12px;background:var(--bg);border:1px solid var(--line);bord
 </footer>
 </div>
 
-<script>
-(function(){
-"use strict";
+<script type="module">
+import {SHAPE_DEFAULTS,TEXTURE_DEFAULTS,WALL_DEFAULTS,TEXTURE_PRESETS as PRESETS,TEXTURE_FIELDS as TEX,SHAPE_FIELDS as SHAPE,COLOR_FIELDS as PALETTE,
+  gridGradients as GRID,posterGradients as POSTER,printGradients as PRINT,defaultGradients as DEFAULTS,GRADIENT_NAMES as NAMES,PRINT_COLORS as PAL,
+  sortStops as sorted,gradientCss,fillStyle,grainFilter,compose as drawPiece,SQUIRCLE,shapeCount,packStops,encodeLink,decodeLink} from './src/index.js';
 const $=id=>document.getElementById(id);
-const S=(...a)=>{const o=[];for(let i=0;i<a.length;i+=2)o.push({c:a[i],p:a[i+1]});return o};
-const K='#000000';
 
-const GRID=()=>[
- S('#e9a6c4',0,'#3fae9a',22,'#1d86b8',48,'#3b2f7a',72,'#2a1a1a',100),
- S('#f6b8e0',0,'#b79cf0',15,'#1a2fe6',38,'#1a1f5c',60,'#2a1712',80,'#070418',100),
- S('#6e0f05',0,'#7a1206',12,'#f04a0a',28,'#ff9a1a',40,'#e3c9cc',55,'#9fbdf0',75,'#1f3fa8',100),
- S('#c070f5',0,'#8a8410',28,K,48,K,53,'#1f5cf0',68,'#8f8ff5',85,'#f0b0c0',100),
- S('#8ec5ee',0,'#e6a0c0',10,'#ff7a0a',30,'#ff4a0a',65,'#c8140a',100),
- S('#f5a0f0',0,'#f5a0c8',30,'#f59a80',50,'#ff8c14',65,'#f0c814',100),
- S('#2a78b0',0,K,25,K,35,'#5a3020',55,'#8aa81e',80,'#c8cff5',100),
- S('#f0d80a',0,'#ff7a0a',20,'#5a1005',36,K,44,K,52,'#2a14d8',65,'#2a50f0',80,'#8eb0f5',100),
- S('#ff4a0a',0,'#f08a28',22,'#d8a830',38,'#1f50f5',60,'#0a0a50',85,'#05030f',100),
- S(K,0,'#4a0f7a',28,'#c05a14',55,'#b08878',75,'#8eb8d8',100),
- S('#2a6ab0',0,'#c81ea0',18,'#f03a28',38,'#ff8a28',50,'#f0b8a0',68,'#dcdcf5',86,'#e4e4f8',100),
- S('#1f96d8',0,'#4a5a60',25,'#3a1a05',60,'#6a5a68',85,'#7a7890',100),
- S('#0f3a80',0,'#1f5ec8',30,'#3f8ac8',55,'#7f9ab8',75,'#f08a6a',100),
- S(K,0,'#0a1450',20,'#0f5a50',45,'#0f8a28',62,'#8a8a28',82,'#f08060',100),
- S('#0a0f14',0,'#3a4a6a',25,'#6a8ab8',45,'#f0a060',68,'#f08a40',100),
- S('#000005',0,'#0a0540',40,'#0f2a5a',75,'#2a4a6a',100),
- S(K,0,'#5a1408',22,'#d83a0a',50,'#ff8a0a',75,'#f0a0b0',90,'#c8a0f0',100),
- S('#d0d0d8',0,'#7ab0f0',15,'#2a60a8',35,'#2a0f05',50,'#b85a14',78,'#e0c8c0',100),
- S('#000008',0,'#0a0a60',18,'#1428d8',35,'#2a70e8',55,'#3ac0e8',75,'#b0e8d0',100),
- S('#e0b0d0',0,'#f07850',22,'#e8b030',50,'#c8b850',68,'#28b8e8',100)];
-
-const POSTER=()=>[
- S('#d8d0e8',0,'#f050f5',25,'#f0607a',50,'#f05a0a',65,'#f8c8a0',90,'#f5d0b8',100),
- S('#ffb050',0,'#f08a40',25,'#b04a50',48,'#6a0a6a',65,'#3a0a40',82,'#1f0a28',100),
- S('#2a3070',0,'#5a70f0',25,'#b0a0f5',42,'#f0c0e8',50,'#f0b090',60,'#ff6a0a',72,'#ff9040',85,'#f0b8c8',95,'#e0b8f0',100),
- S('#b0b8f5',0,'#90c0f0',18,'#60e0a0',38,'#30f010',49,'#b0e060',62,'#d8c090',72,'#f0b0c0',85,'#e0b8f5',100),
- S('#0a1a0a',0,'#7a4a0a',25,'#a06a0a',42,'#80c070',62,'#70b8f0',80,'#c8a8f0',100),
- S('#a0a0f0',0,'#1090f5',18,'#0a20c8',40,K,55,'#5a1a05',66,'#ff6a0a',82,'#ffa050',100),
- S('#9080f5',0,'#5030e0',22,K,48,K,58,'#a010c8',80,'#f0a8e8',100),
- S('#e08a80',0,'#9060a0',28,'#1020a0',60,'#0a0a30',100)];
-
-/* Warm primaries with pink and green, a near-black maroon for depth, cream for glow */
-const PAL={blue:'#1f5fe0',red:'#f53b36',tang:'#ff7a2e',mari:'#ffb83d',hot:'#ff4fb0',soft:'#f9a9d2',forest:'#1f6b36',green:'#2db83a',peri:'#8fa6ff',cream:'#fff0c8',maroon:'#2a0a14',black:'#1e1e1c'};
-const PRINT=()=>{const P=PAL;return [
- S(P.blue,0,P.peri,25,P.hot,60,P.red,100),
- S(P.red,0,P.tang,35,P.mari,65,P.cream,100),
- S(P.maroon,0,P.red,45,P.hot,75,P.soft,100),
- S(P.forest,0,P.green,40,P.mari,80,P.cream,100),
- S(P.green,0,P.forest,45,P.black,100),
- S(P.soft,0,P.hot,30,P.blue,70,P.maroon,100),
- S(P.maroon,0,P.maroon,30,P.cream,42,P.mari,60,P.tang,100),
- S(P.peri,0,P.blue,40,P.maroon,62,P.red,80,P.tang,100),
- S(P.cream,0,P.soft,30,P.hot,60,P.red,100),
- S(P.mari,0,P.tang,30,P.red,55,P.maroon,100),
- S(P.blue,0,P.maroon,35,P.hot,55,P.soft,75,P.cream,100),
- S(P.forest,0,P.maroon,30,P.red,60,P.mari,100),
- S(P.hot,0,P.soft,20,P.peri,50,P.blue,100),
- S(P.cream,0,P.mari,25,P.green,60,P.forest,100),
- S(P.red,0,P.hot,35,P.peri,70,P.cream,100),
- S(P.black,0,P.blue,40,P.peri,70,P.soft,100),
- S(P.tang,0,P.mari,20,P.cream,40,P.soft,60,P.hot,80,P.maroon,100),
- S(P.maroon,0,P.forest,35,P.green,60,P.cream,85,P.soft,100),
- S(P.soft,0,P.cream,20,P.mari,45,P.red,75,P.maroon,100),
- S(P.blue,0,P.hot,50,P.mari,100)]};
-
-const DEFAULTS=()=>[...GRID(),...POSTER(),...PRINT(),S('#ffffff',0,'#e8f3f8',44,'#cac7bf',100)];
-/* One name per default gradient, in the same order */
-const NAMES=["Coney Island Dusk", "Montauk Midnight", "Hudson Sunrise", "Bodega Neon", "Rockaway Sunset", "Finger Lakes Peach", "Gowanus", "Taxi at Midnight", "Saranac Campfire", "Brownstone at Dawn", "Manhattanhenge", "Lake Effect", "Staten Island Ferry", "Central Park After Dark", "Brooklyn Bridge Dawn", "East River Midnight", "Radio City", "Buffalo Steel", "Niagara", "Jones Beach", "State Fair Cotton Candy", "Harlem Nocturne", "High Line Twilight", "Sheep Meadow", "Catskill Morning", "Lincoln Tunnel", "Village Vanguard", "Thousand Islands Dusk", "Times Square", "Fire Island", "Botanic Garden Cherry", "Hudson Valley Orchard", "Adirondack Pine", "Pink Moon over Astoria", "Chocolate Egg Cream", "Shea Stadium", "Strawberry Fields", "Cider Donut", "Apollo Marquee", "Feast of San Gennaro", "Luna Park", "North Fork Sweet Corn", "Roosevelt Island Tram", "Blue Note", "Sunset Park", "Magnolia at Green-Wood", "Chautauqua Sunset", "MetroCard", "Nor'easter"];
-
-let state={names:NAMES.slice(),view:'lab',tab:'colors',mark:true,wall:{phone:{scale:100,x:0,y:6,rotate:false,clock:19},mac:{scale:88,x:0,y:-4,rotate:false}},sel:0,sort:'hue',what:'block',list:DEFAULTS(),
-  tex:{scatter:40,grain:0.4,fine:0.85,tint:0.3,seed:4,space:'srgb',fade:0,screen:'none',ssize:3,sstr:0.45,scolor:'#ffffff',sblend:'normal',sangle:45},
-  shape:{kind:'bleed',fill:'down',ground:'#f2efe9',count:5,vary:'one',shift:0,rows:3,stagger:0,gap:3,round:100,margin:10,rseed:7,blend:'normal',seam:'wrap',corner:'round',aspect:'square'}};
+let state={names:NAMES.slice(),view:'lab',tab:'colors',mark:true,wall:structuredClone(WALL_DEFAULTS),sel:0,sort:'hue',what:'block',list:DEFAULTS(),
+  tex:{...TEXTURE_DEFAULTS},shape:{...SHAPE_DEFAULTS}};
 
 /* ---------- controls ---------- */
-const px=v=>v+'px', frac=v=>Math.round(v*100)+'%', pct=v=>v+'%';
-const deg=v=>v+'°';
-const BLENDS=['normal','multiply','screen','overlay','soft-light','hard-light','color-dodge','color-burn','difference'].map(b=>[b,b==='normal'?'Normal':b==='multiply'?'Multiply (overprint)':b[0].toUpperCase()+b.slice(1).replace('-',' ')]);
-const TEX=[
- ['scatter','Scatter','range',0,160,1,px],
- ['grain','Grain','range',0,1,.01,frac],
- ['fine','Fineness','range',.2,1.4,.01,v=>(+v).toFixed(2)],
- ['tint','Color in grain','range',0,1,.01,frac],
- ['fade','Fade to ground','range',0,100,1,pct],
- ['screen','Screen','select',[['none','None'],['dots','Dots'],['lines','Fine lines']]],
- ['ssize','Screen size','range',1.5,8,.5,px],
- ['sstr','Screen strength','range',.05,1,.01,frac],
- ['sangle','Screen angle','range',0,90,1,deg],
- ['scolor','Dot color','color'],
- ['sblend','Dot blend','select',BLENDS],
- ['space','Blend colors in','select',[['srgb','sRGB (closest to the references)'],['oklab','OKLab (smoother, fewer muddy mids)'],['oklch','OKLCH (travels around the hue wheel)']]]];
-const SHAPE=[
- ['kind','Shape','select',[['bleed','Full bleed'],['pills','Stacked pills'],['columns','Columns'],['circles','Circle grid'],['rings','Rings']]],
- ['fill','Gradient type','select',[['down','Linear, top to bottom'],['across','Linear, left to right'],['diag','Linear, diagonal'],['radial','Radial'],['conic','Conic']]],
- ['seam','Conic seam','select',[['wrap','Soft return to the first color'],['mirror','Mirrored, there and back'],['hard','Hard edge']]],
- ['count','Count','range',1,12,1,v=>String(state.shape.kind==='circles'?Math.min(v,8):v),1],
- ['rows','Rows','range',1,8,1,v=>String(v),1],
- ['stagger','Stagger','range',0,40,1,pct,1],
- ['gap','Gap or overlap','range',-30,12,.5,pct,1],
- ['round','Roundness','range',0,100,1,pct,1],
- ['corner','Corner shape','select',[['round','Round'],['squircle','Squircle']],0,0,0,1],
- ['margin','Margin','range',0,25,1,pct,1],
- ['aspect','Proportions','select',[['square','Square'],['tall45','Tall, 4 to 5'],['tall23','Tall, 2 to 3'],['wide54','Wide, 5 to 4'],['wide32','Wide, 3 to 2'],['fill','Fill the screen']],0,0,0,1]];
-const SQUIRCLE=!!(window.CSS&&CSS.supports&&CSS.supports('corner-shape','squircle'));
-const circleDims=sh=>[Math.min(sh.count,8),Math.max(1,Math.min(8,sh.rows||3))], circleN=sh=>circleDims(sh)[0]*circleDims(sh)[1];
-/* Color decisions that apply across the whole composition live on the Colors tab */
-const PALETTE=[
- ['vary','Color source','select',[['one','This gradient on every shape'],['next','This and the ones after it in the library'],['rand','Random from the library, print-style picks'],['saved','Saved set from a link']],0,0,0,1],
- ['shift','Color shift','range',0,100,1,pct,1],
- ['blend','Blending mode','select',BLENDS,0,0,0,1]];
-const ASPECT={square:1,tall45:.8,tall23:2/3,wide54:1.25,wide32:1.5};  /* width over height; Fill the screen has none */
 const ctl=[];
 function buildRows(host,spec,obj,prefix){
   spec.forEach(([key,label,type,a,b,c,fmt,more])=>{
@@ -432,7 +334,7 @@ function buildRows(host,spec,obj,prefix){
   });
 }
 function sync(){
-  ctl.forEach(c=>{const v=state[c.obj][c.key]; c.inp.value=v; if(c.out) c.out.textContent=c.fmt(v);
+  ctl.forEach(c=>{const v=state[c.obj][c.key]; c.inp.value=v; if(c.out) c.out.textContent=c.fmt(v,state.shape);
     if(c.row.dataset.more) c.row.hidden=state.shape.kind==='bleed';
     if(c.key==='gap') c.row.hidden=state.shape.kind==='bleed'||state.shape.kind==='rings';
     if(c.key==='ssize'||c.key==='sstr'||c.key==='sangle') c.row.hidden=state.tex.screen==='none';
@@ -455,7 +357,7 @@ function sync(){
     $('wallSave').textContent='Download '+(state.view==='phone'?'iPhone':'Mac')+' wallpaper'}
   const so=$('s_vary').querySelector('option[value="saved"]'); if(so) so.hidden=so.disabled=!state.shape.saved;
   $('randNote').hidden=!(state.shape.vary==='rand'&&state.shape.kind!=='bleed');
-  $('defs').innerHTML=filterMarkup();
+  $('defs').innerHTML=grainFilter(state.tex);
 }
 
 /* ---------- color helpers ---------- */
@@ -563,191 +465,15 @@ function reorder(){
   ord=idx.sort((a,b)=>key(a)-key(b)||a-b);
 }
 
-/* ---------- gradient strings ---------- */
-const sorted=st=>st.slice().sort((a,b)=>a.p-b.p);
-const r1=x=>+(+x).toFixed(1);
-const inSpace=()=>state.tex.space==='srgb'?'':' in '+state.tex.space;
-const stopList=st=>sorted(st).map(s=>s.c+' '+s.p+'%').join(', ');
-function css(st,dir){ return 'linear-gradient('+(dir||'to bottom')+inSpace()+', '+stopList(st)+')'; }
-/* Fill for shape i of n. Color shift slides each shape's gradient a step further along. */
-function fillStyle(st,i,n){
-  const f=state.shape.fill, sh=n>1?state.shape.shift/100*i/(n-1):0;
-  if(f==='radial') return {background:'radial-gradient(circle farthest-corner at '+r1(50+35*sh)+'% '+r1(50-35*sh)+'%'+inSpace()+', '+stopList(st)+')'};
-  if(f==='conic'){
-    /* A conic sweep ends where it began, so the last color has to meet the first one somehow */
-    const s=sorted(st), seam=state.shape.seam;
-    const stops=seam==='hard'?stopList(st)
-      :seam==='mirror'?s.map(x=>x.c+' '+r1(x.p/2)+'%').concat(s.slice().reverse().map(x=>x.c+' '+r1(100-x.p/2)+'%')).join(', ')
-      :s.map(x=>x.c+' '+r1(x.p*.8)+'%').join(', ')+', '+s[0].c+' 100%';
-    return {background:'conic-gradient(from '+r1(sh*360)+'deg'+inSpace()+', '+stops+')'};
-  }
-  const dir=f==='across'?'to right':f==='diag'?'to bottom right':'to bottom';
-  if(!sh) return {background:css(st,dir)};
-  /* There and back again, at double size, so sliding it never shows a seam */
-  const s=sorted(st), loop=s.map(x=>x.c+' '+r1(x.p/2)+'%').concat(s.slice().reverse().map(x=>x.c+' '+r1(100-x.p/2)+'%')).join(', ');
-  return {background:'linear-gradient('+dir+inSpace()+', '+loop+')',
-    backgroundSize:f==='across'?'200% 100%':f==='diag'?'200% 200%':'100% 200%',
-    backgroundPosition:f==='across'?r1(sh*100)+'% 0':f==='diag'?r1(sh*100)+'% '+r1(sh*100)+'%':'0 '+r1(sh*100)+'%'};
-}
-function maskFor(){
-  const t=state.tex, f=state.shape.fill, m=[];
-  if(t.screen==='lines'){
-    const s=t.ssize, w=r1(Math.max(.75,s*(1-.8*t.sstr)));
-    m.push(f==='radial'||f==='conic'||state.shape.kind==='rings'
-      ?'repeating-radial-gradient(circle, #000 0 '+w+'px, transparent '+w+'px '+s+'px)'
-      :'repeating-linear-gradient('+t.sangle+'deg, #000 0 '+w+'px, transparent '+w+'px '+s+'px)');
-  }
-  if(t.fade>0){
-    const a=100-t.fade;
-    m.push(f==='radial'?'radial-gradient(closest-side, #000 '+a+'%, transparent 100%)'
-      :'linear-gradient('+(f==='across'?'to right':f==='diag'?'to bottom right':'to bottom')+', #000 '+a+'%, transparent 100%)');
-  }
-  return m;
-}
-function dotsStyle(){
-  const t=state.tex, s=t.ssize, r=r1(s*.3), n=parseInt(t.scolor.slice(1),16);
-  const c='rgba('+(n>>16&255)+', '+(n>>8&255)+', '+(n&255)+', '+(+t.sstr.toFixed(2))+')';
-  /* A square bigger than the shape's diagonal, so the grid still covers it at any angle */
-  const o={position:'absolute',left:'50%',top:'50%',width:'150cqmax',height:'150cqmax',transform:'translate(-50%, -50%) rotate('+t.sangle+'deg)',
-    background:'radial-gradient(circle, '+c+' 0 '+r+'px, transparent '+r1(r+.7)+'px) 0 0 / '+s+'px '+s+'px'};
-  if(t.sblend!=='normal') o.mixBlendMode=t.sblend;
-  return o;
-}
-
-/* ---------- the filter ---------- */
-function monoMatrix(t){
-  const a=((1-t)/3), d=(a+t), f=x=>+x.toFixed(3);
-  return [f(d),f(a),f(a),0,0, f(a),f(d),f(a),0,0, f(a),f(a),f(d),0,0, 0,0,0,0,1].join(' ');
-}
-function filterMarkup(k){
-  const t=state.tex;
-  return '<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">\n'+
-'  <filter id="grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">\n'+
-'    <!-- 1. Scatter: push pixels up and down along a noise field -->\n'+
-'    <feTurbulence type="fractalNoise" baseFrequency="'+t.fine+'" numOctaves="2" seed="'+t.seed+'" result="warp"/>\n'+
-'    <!-- Keep the green channel for y; pin x to 0.5, which means no sideways shift -->\n'+
-'    <feColorMatrix in="warp" type="matrix" values="0 0 0 0 0.5 0 1 0 0 0 0 0 0 0 0.5 0 0 0 0 1" result="vmap"/>\n'+
-'    <feDisplacementMap in="SourceGraphic" in2="vmap" scale="'+r1(t.scatter*(k||1))+'" xChannelSelector="R" yChannelSelector="G" result="scattered"/>\n'+
-'    <!-- Put the original underneath so displaced edges never go transparent -->\n'+
-'    <feMerge result="base"><feMergeNode in="SourceGraphic"/><feMergeNode in="scattered"/></feMerge>\n'+
-'    <!-- Make the color opaque for now; step 3 cuts the shape back out -->\n'+
-'    <feColorMatrix in="base" type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 1" result="solid"/>\n'+
-'    <!-- 2. Grain: add (noise - 0.5) * amount to every pixel -->\n'+
-'    <feTurbulence type="fractalNoise" baseFrequency="'+t.fine+'" numOctaves="3" seed="'+(t.seed+5)+'" result="noise"/>\n'+
-'    <feColorMatrix in="noise" type="matrix" values="'+monoMatrix(t.tint)+'" result="speck"/>\n'+
-'    <feComposite in="solid" in2="speck" operator="arithmetic" k1="0" k2="1" k3="'+t.grain+'" k4="'+(+(-t.grain/2).toFixed(3))+'" result="grained"/>\n'+
-(t.fade>0?
-'    <!-- 3. Shape: compare the element\'s alpha with the noise, so a soft fade becomes a stipple -->\n'+
-'    <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2.2 0 0 0 -0.6" result="thresh"/>\n'+
-'    <feComposite in="SourceGraphic" in2="thresh" operator="arithmetic" k1="0" k2="1.3" k3="-1" k4="0" result="cut"/>\n'+
-'    <feComponentTransfer in="cut" result="shape"><feFuncA type="linear" slope="30" intercept="0"/></feComponentTransfer>\n'+
-'    <feComposite in="grained" in2="shape" operator="in"/>\n'
-:
-'    <!-- 3. Shape: keep the texture inside the element\'s own edges -->\n'+
-'    <feComposite in="grained" in2="SourceGraphic" operator="in"/>\n')+
-'  </filter>\n</svg>';
-}
-
 /* ---------- the composition ---------- */
-function el(styles){const d=document.createElement('div');Object.assign(d.style,styles);return d}
-function shapeEl(outer,st,i,n,radius){
-  const o=el(Object.assign({filter:'url(#grain)',containerType:'size'},outer));
-  const f=el(Object.assign({position:'relative',width:'100%',height:'100%',overflow:'hidden',borderRadius:radius},fillStyle(st,i,n)));
-  const m=maskFor();
-  if(m.length){
-    f.style.setProperty('-webkit-mask-image',m.join(', ')); f.style.setProperty('mask-image',m.join(', '));
-    if(m.length>1){f.style.setProperty('-webkit-mask-composite','source-in'); f.style.setProperty('mask-composite','intersect')}
-  }
-  if(state.tex.screen==='dots'){f.style.containerType='size';f.appendChild(el(dotsStyle()))}
-  if(state.shape.blend!=='normal'&&state.shape.kind!=='bleed') o.style.mixBlendMode=state.shape.blend;
-  if(radius!=='0'&&state.shape.corner==='squircle'&&SQUIRCLE) f.style.setProperty('corner-shape','squircle');
-  o.appendChild(f); return o;
+const css=(st,dir)=>gradientCss(st,{direction:dir,space:state.tex.space});
+/* The gradient for each of n shapes, from the Color source setting */
+function colorsFor(n){
+  const sh=state.shape, L=state.list, at=Math.max(0,ord.indexOf(state.sel));
+  return sh.vary==='saved'&&sh.saved&&sh.saved.length?Array.from({length:n},(_,i)=>sh.saved[i%sh.saved.length])
+    :sh.vary==='rand'?randomPicks(n).map(i=>L[i]):sh.vary==='next'?Array.from({length:n},(_,i)=>L[ord[(at+i)%ord.length]]):[L[state.sel]];
 }
-function compose(stage,room){
-  /* A device can turn the layout a quarter turn: pills become columns and the gradient turns with them */
-  if(room&&room.rotate&&!room.turned){
-    const keep=state.shape, flip={pills:'columns',columns:'pills',across:'down',down:'across'};
-    state.shape=Object.assign({},keep,{kind:flip[keep.kind]||keep.kind,fill:flip[keep.fill]||keep.fill},
-      keep.kind==='circles'?{count:circleDims(keep)[1],rows:circleDims(keep)[0]}:{});
-    try{compose(stage,Object.assign({},room,{turned:true}))}finally{state.shape=keep}
-    return;
-  }
-  const sh=state.shape, L=state.list;
-  const at=Math.max(0,ord.indexOf(state.sel));
-  const count=sh.kind==='bleed'?1:sh.kind==='circles'?circleN(sh):sh.count;
-  const picks=sh.vary==='rand'?randomPicks(count):null, kept=sh.vary==='saved'&&sh.saved&&sh.saved.length?sh.saved:null;
-  const stops=i=>kept?kept[i%kept.length]:picks?L[picks[i]]:sh.vary==='next'?L[ord[(at+i)%ord.length]]:L[state.sel];
-  stage.textContent=''; stage.style.background=sh.ground; stage.style.isolation='isolate';
-  stage.dataset.bottom='200';  /* full bleed covers everything */
-  if(sh.kind==='bleed'){stage.appendChild(shapeEl({position:'absolute',inset:'0'},stops(0),0,1,'0'));addMark(stage,room);return}
-  /* Half of each shape's own shorter side at 100%, so every size of shape rounds by the same proportion */
-  const radius=r1(sh.round/2)+'cqmin';
-  /* Placement: the art's box is the stage less its margin, scaled about the center and nudged. It can be far larger than the stage; the stage crops it. */
-  const base=100-2*sh.margin, k=room?room.scale/100:1, cx=50+(room?room.x:0), cy=50+(room?room.y:0);
-  /* Proportions: the art keeps one shape on every screen. It is fitted inside the margins like a picture in a frame,
-     so a phone or a wide display shows the same composition, only with more ground around it. */
-  let w=base*k, h=base*k;
-  const ar0=ASPECT[sh.aspect], SW=stage.clientWidth||(room&&room.w)||0, SH=stage.clientHeight||(room&&room.h)||0;
-  if(ar0&&SW&&SH){
-    const ar=room&&room.turned?1/ar0:ar0, px=Math.min(base/100*SW,base/100*SH*ar)*k;
-    w=px/SW*100; h=px/ar/SH*100;
-  }
-  stage.dataset.bottom=r1(cy+h/2);
-  const pad=el({position:'absolute',left:r1(cx-w/2)+'%',top:r1(cy-h/2)+'%',width:r1(w)+'%',height:r1(h)+'%',containerType:'size',display:'flex',alignItems:'center',justifyContent:'center'});
-  /* Nested corners share one center: inner radius = outer radius - inset.
-     Written in each ring's own cqmin, so it is the outer radius less the inset, over the ring's scale. */
-  const nested=(i,n)=>r1(Math.max(0,(sh.round/200-i/(2*n))/(1-i/n)*100))+'cqmin';
-  const flat=sh.gap<0&&sh.blend==='normal'&&sh.round===0&&sh.stagger===0;
-  const wave=(i,n)=>r1(Math.sin(i/n*Math.PI*2)*sh.stagger/2);
-  let host;
-  if(sh.kind==='pills'||sh.kind==='columns'){
-    const col=sh.kind==='columns', n=sh.count;
-    host=el({width:'100%',height:'100%',display:'flex',flexDirection:col?'row':'column',alignItems:'center'});
-    /* Square shapes that overlap with Normal blending hide the overlap, except that the last one shows wider than the rest.
-       In that case the overlap is dropped, so every shape shows at the same size. */
-    const g=i=>i?(flat?0:sh.gap)+(col?'cqw':'cqh'):'0';
-    for(let i=0;i<n;i++) host.appendChild(shapeEl(col
-      ?{flex:'1',minWidth:'0',marginLeft:g(i),height:(100-sh.stagger)+'%',transform:'translateY('+wave(i,n)+'%)'}
-      :{flex:'1',minHeight:'0',marginTop:g(i),width:(100-sh.stagger)+'%',transform:'translateX('+wave(i,n)+'%)'},stops(i),i,n,radius));
-  }else if(sh.kind==='circles'){
-    const [c,rws]=circleDims(sh), n=c*rws;
-    host=el({width:'min(100cqw, '+r1(100*c/rws)+'cqh)',aspectRatio:c+' / '+rws,display:'grid',alignContent:'center',gridTemplateColumns:'repeat('+c+', 1fr)',gap:r1(Math.max(0,sh.gap)/2)+'cqmin'});
-    for(let i=0;i<n;i++){const row=Math.floor(i/c);
-      host.appendChild(shapeEl({aspectRatio:'1',minWidth:'0',transform:'translateX('+r1((row%2?1:-1)*sh.stagger/2)+'%)'+(sh.gap<0&&!flat?' scale('+r1(1-sh.gap/50)+')':'')},stops(i),i,n,radius))}
-  }else{
-    const n=sh.count;
-    host=el({position:'relative',width:'min(100cqw, 100cqh)',aspectRatio:'1'});
-    for(let i=0;i<n;i++){const size=100*(1-i/n), off=(100-size)/2;
-      host.appendChild(shapeEl({position:'absolute',width:r1(size)+'%',height:r1(size)+'%',left:r1(off)+'%',top:r1(off+off*sh.stagger/40)+'%'},stops(i),i,n,nested(i,n)))}
-  }
-  pad.appendChild(host); stage.appendChild(pad); addMark(stage,room);
-}
-/* The Plasticmind mark: tucked just under the art when there is room, otherwise parked near the bottom, clear of the Dock or the lock screen buttons */
-const MARK={'#f2efe9':'#b5ab9c','#d9d4cf':'#9c9288','#c2c8c8':'#869496','#d8c4bb':'#ae8d81','#1a1a1a':'#57524c'};
-/* For a custom ground: the same color, pulled a step toward black or white */
-function tone(c){const v=parseInt(c.slice(1),16), ch=[v>>16&255,v>>8&255,v&255], light=.2126*ch[0]+.7152*ch[1]+.0722*ch[2]>128;
-  return '#'+ch.map(x=>Math.round(light?x*.76:x+(255-x)*.26).toString(16).padStart(2,'0')).join('')}
-function addMark(stage,room){
-  if(!state.mark) return;
-  const ground=state.shape.ground, limit=!room?94.6:room.clock?93.2:86.3, under=+stage.dataset.bottom+2.2, top=Math.min(under,limit);
-  /* When the art runs past the mark's spot, the mark lands on top of it. A ground-colored chip looks wrong there,
-     so it becomes a smoked-glass chip with white letters, which reads over any color. */
-  const over=under>limit;
-  stage.style.containerType='size';
-  const NS='http://www.w3.org/2000/svg', svg=document.createElementNS(NS,'svg');
-  /* Sized to the screen the way it sits in the lab: about 7% of the shorter side, a little more on the phone so the letters stay readable */
-  const wide=!room?'7cqw':room.clock?'10cqw':'6cqh', tall=!room?'4.11cqw':room.clock?'5.87cqw':'3.52cqh';
-  svg.setAttribute('viewBox','0 0 150 88'); svg.setAttribute('aria-hidden','true');
-  svg.setAttribute('style','position:absolute;left:50%;top:'+r1(top)+'%;width:'+wide+';height:'+tall+';transform:translateX(-50%)');
-  const rect=document.createElementNS(NS,'rect'); rect.setAttribute('width','150'); rect.setAttribute('height','88'); rect.setAttribute('fill',over?'#000':MARK[ground]||tone(ground)); if(over) rect.setAttribute('fill-opacity','.34'); svg.appendChild(rect);
-  ['m32.58,84v-24.01h12.81c5.62,0,8.64,3.74,8.64,8.24s-3.02,8.21-8.64,8.21h-5.54v7.56h-7.27Zm14.07-15.77c0-1.3-.97-1.91-2.2-1.91h-4.61v3.78h4.61c1.22,0,2.2-.61,2.2-1.87Z',
-   'm77.65,84v-14.43l-5.36,14.43h-3.24l-5.36-14.43v14.43h-7.27v-24.01h10.04l4.21,11.52,4.21-11.52h10.04v24.01h-7.27Z',
-   'm88.81,84v-24.01h10.73c7.56,0,13.17,4.32,13.17,11.99s-5.62,12.02-13.14,12.02h-10.76Zm16.52-12.02c0-3.24-1.87-5.65-5.76-5.65h-3.49v11.34h3.46c3.64,0,5.79-2.66,5.79-5.69Z']
-    .forEach(d=>{const p=document.createElementNS(NS,'path');p.setAttribute('d',d);p.setAttribute('fill',over?'#fff':ground); if(over) p.setAttribute('fill-opacity','.92');
-      p.setAttribute('transform','translate(-6.36 -36.63) scale(1.12)');  /* letters centered, about 60% of the width */
-      svg.appendChild(p)});
-  stage.appendChild(svg);
-}
+const compose=(stage,room)=>drawPiece(stage,{shape:state.shape,tex:state.tex,colors:colorsFor(shapeCount(state.shape)),mark:state.mark},room);
 function pretty(node,depth){
   const pad='  '.repeat(depth), open=pad+'<div style="'+(node.getAttribute('style')||'').replace(/"/g,"'")+'">';
   if(!node.children.length) return open+'</div>';
@@ -755,66 +481,30 @@ function pretty(node,depth){
 }
 function codeText(){
   const st=cur();
-  if(state.what==='filter') return filterMarkup()+'\n\n<style>\n  .grainy { filter: url(#grain); }\n</style>';
+  if(state.what==='filter') return grainFilter(state.tex)+'\n\n<style>\n  .grainy { filter: url(#grain); }\n</style>';
   if(state.what==='vars'){const seen={};return ':root {\n'+state.list.map((s,i)=>{let k=slug(state.names[i]||'');seen[k]=(seen[k]||0)+1;if(seen[k]>1)k+='-'+seen[k];return '  --grain-'+k+': '+css(s)+';'}).join('\n')+'\n}'}
   if(state.what==='one'){
     const v=$('view'), ratio=Math.round(v.clientWidth)+' / '+Math.round(v.clientHeight);
-    return filterMarkup()+'\n\n<div style="position: relative; overflow: hidden; isolation: isolate; aspect-ratio: '+ratio+'; background: '+state.shape.ground+';">\n'+
+    return grainFilter(state.tex)+'\n\n<div style="position: relative; overflow: hidden; isolation: isolate; aspect-ratio: '+ratio+'; background: '+state.shape.ground+';">\n'+
       [...v.children].filter(c=>c.tagName==='DIV').map(c=>pretty(c,1)).join('\n')+'\n</div>';
   }
-  const f=fillStyle(st,0,1);
+  const f=fillStyle(st,state);
   return '.block {\n  background: '+f.background+';\n}';
 }
 
 /* ---------- settings in the link ---------- */
-/* Everything needed to redraw the piece, packed into a hash made only of letters, digits, and hyphens.
-   The colors travel with it, so a link still works after the library changes. */
-const SK=['kind','fill','ground','count','vary','shift','stagger','gap','round','margin','rseed','blend','seam','corner','rows','aspect'];
-const TK=['scatter','grain','fine','tint','seed','space','fade','screen','ssize','sstr','scolor','sblend','sangle'];
-const packStops=st=>sorted(st).map(x=>x.c.slice(1)+Math.round(x.p).toString(36).padStart(2,'0')).join('');
-function unpackStops(str){
-  if(typeof str!=='string'||!/^([0-9a-f]{6}[0-9a-z]{2}){2,24}$/i.test(str)) return null;
-  return str.match(/.{8}/g).map(x=>({c:'#'+x.slice(0,6).toLowerCase(),p:Math.max(0,Math.min(100,parseInt(x.slice(6),36)||0))}));
-}
-function shapeCount(){const sh=state.shape;return sh.kind==='bleed'?1:sh.kind==='circles'?circleN(sh):sh.count}
-function makeHash(){
-  const sh=state.shape, L=state.list, n=shapeCount(), at=Math.max(0,ord.indexOf(state.sel));
-  const per=sh.vary==='saved'&&sh.saved?Array.from({length:n},(_,i)=>sh.saved[i%sh.saved.length])
-    :sh.vary==='rand'?randomPicks(n).map(i=>L[i]):sh.vary==='next'?Array.from({length:n},(_,i)=>L[ord[(at+i)%ord.length]]):[L[state.sel]];
-  const g=[], m=per.map(st=>{const k=packStops(st);let i=g.indexOf(k);if(i<0){g.push(k);i=g.length-1}return i.toString(36)}).join('');
-  const P=state.wall.phone, M=state.wall.mac;
-  /* p: format, mark, then placement for iPhone and Mac */
-  const json=JSON.stringify({s:SK.map(k=>sh[k]),t:TK.map(k=>state.tex[k]),g,m,p:[state.view,state.mark?1:0,P.scale,P.x,P.y,P.rotate?1:0,P.clock,M.scale,M.x,M.y,M.rotate?1:0]});
-  return 'v1-'+btoa(json).replace(/=+$/,'').replace(/\+/g,'-a').replace(/\//g,'-b');
-}
+const makeHash=()=>encodeLink({shape:state.shape,tex:state.tex,colors:colorsFor(shapeCount(state.shape)),view:state.view,mark:state.mark,wall:state.wall});
 function applyHash(hash){
-  if(typeof hash!=='string'||hash.indexOf('v1-')!==0) return false;
-  let d; try{d=JSON.parse(atob(hash.slice(3).replace(/-a/g,'+').replace(/-b/g,'/')))}catch(e){return false}
-  if(!d||!Array.isArray(d.s)||!Array.isArray(d.t)||!Array.isArray(d.g)) return false;
-  /* A link is outside input: take a value only if its control would accept it */
-  const take=(obj,keys,vals)=>keys.forEach((k,i)=>{
-    const v=vals[i], c=ctl.find(x=>x.obj===obj&&x.key===k);
-    if(c&&c.inp.tagName==='SELECT'){if([...c.inp.options].some(o=>o.value===v)) state[obj][k]=v}
-    else if(c&&c.inp.type==='color'){if(typeof v==='string'&&/^#[0-9a-f]{6}$/i.test(v)) state[obj][k]=v}
-    else if(c){if(typeof v==='number'&&isFinite(v)) state[obj][k]=Math.max(+c.inp.min,Math.min(+c.inp.max,v))}
-    else if(k==='ground'){if(typeof v==='string'&&/^#[0-9a-f]{6}$/i.test(v)) state[obj][k]=v.toLowerCase()}
-    else if(typeof v==='number'&&isFinite(v)) state[obj][k]=Math.floor(Math.abs(v))%100000;  /* the two seeds */
-  });
-  take('shape',SK,d.s); take('tex',TK,d.t);
-  if(Array.isArray(d.p)){
-    const num=(v,lo,hi,dflt)=>typeof v==='number'&&isFinite(v)?Math.max(lo,Math.min(hi,v)):dflt, p=d.p, P=state.wall.phone, M=state.wall.mac;
-    if(['lab','phone','mac'].includes(p[0])) state.view=p[0];
-    state.mark=p[1]!==0;
-    Object.assign(P,{scale:num(p[2],30,400,P.scale),x:num(p[3],-100,100,P.x),y:num(p[4],-100,100,P.y),rotate:p[5]===1,clock:num(p[6],10,40,P.clock)});
-    Object.assign(M,{scale:num(p[7],30,400,M.scale),x:num(p[8],-100,100,M.x),y:num(p[9],-100,100,M.y),rotate:p[10]===1});
-  }
-  const grads=d.g.slice(0,36).map(unpackStops).filter(Boolean); if(!grads.length) return false;
-  const per=typeof d.m==='string'?d.m.slice(0,36).split('').map(ch=>grads[parseInt(ch,36)]||grads[0]):[grads[0]];
+  const d=decodeLink(hash); if(!d) return false;
+  Object.assign(state.shape,d.shape); Object.assign(state.tex,d.tex);
+  if(d.view) state.view=d.view;
+  if(d.wall){state.mark=d.mark; Object.assign(state.wall.phone,d.wall.phone); Object.assign(state.wall.mac,d.wall.mac)}
+  const per=d.colors;
   /* Put the first gradient in the library, so it can be edited */
   const key=packStops(per[0]); let at=state.list.findIndex(st=>packStops(st)===key);
   if(at<0){ensureNames();state.list.push(per[0].map(x=>({c:x.c,p:x.p})));state.names.push('From a link');at=state.list.length-1}
   state.sel=at;
-  if(grads.length>1||state.shape.vary==='saved'){state.shape.saved=per;state.shape.vary='saved'}
+  if(d.gradients.length>1||state.shape.vary==='saved'){state.shape.saved=per;state.shape.vary='saved'}
   else{delete state.shape.saved; if(state.shape.vary==='saved') state.shape.vary='one'; if(state.shape.vary!=='one') state.shape.vary='one'}
   state.appliedHash=hash;
   return true;
@@ -830,7 +520,7 @@ async function renderWallpaper(W,H,dpr,room){
   compose(host,room);
   /* Scatter is set in pixels, so scale it with the layout or a big screen gets a hairline of it */
   const k=Math.min(w,h)/Math.max(1,Math.min(pv.clientWidth,pv.clientHeight));
-  const filter=filterMarkup(k).match(/<filter[\s\S]*<\/filter>/)[0];
+  const filter=grainFilter(state.tex,{scale:k}).match(/<filter[\s\S]*<\/filter>/)[0];
   /* Scale up with a CSS transform inside the foreignObject, not with the SVG viewBox: Safari ignores the viewBox for
      foreignObject content and would draw the art at 1x in the corner of a 2x or 3x canvas. */
   const scaled=document.createElement('div');
@@ -925,12 +615,6 @@ function editor(){
 }
 
 /* ---------- events ---------- */
-const PRESETS={
-  scatter:{scatter:40,grain:.4,fine:.85,tint:.3,fade:0,screen:'none'},
-  stipple:{scatter:0,grain:.5,fine:1.1,tint:0,fade:55,screen:'none'},
-  dots:{scatter:0,grain:.06,fine:.85,tint:0,fade:0,screen:'dots',ssize:3,sstr:.45,sangle:45,scolor:'#ffffff',sblend:'normal'},
-  lines:{scatter:0,grain:.05,fine:.85,tint:0,fade:0,screen:'lines',ssize:4,sstr:.22,sangle:0},
-  smooth:{scatter:0,grain:.04,fine:.85,tint:0,fade:0,screen:'none'}};
 function wire(){
   document.querySelectorAll('[data-ground]').forEach(b=>b.addEventListener('click',()=>{state.shape.ground=b.dataset.ground;sync();paint()}));
   $('groundPick').addEventListener('input',e=>{state.shape.ground=e.target.value;sync();paint()});
@@ -964,7 +648,7 @@ function wire(){
     sh.vary=sh.kind==='rings'?wpick([['one',90],['rand',10]]):wpick([['rand',55],['one',35],['next',10]]);
     sh.rseed=1+Math.floor(Math.random()*99999); sh.shift=int(20,100);
     /* Ground: pale ends (cream, soft pink) wash out on a light ground, so the paler the colors, the likelier the dark ground */
-    const n=sh.kind==='circles'?circleN(sh):sh.count, pos=Math.max(0,ord.indexOf(at));
+    const n=sh.kind==='circles'?shapeCount(sh):sh.count, pos=Math.max(0,ord.indexOf(at));
     const used=sh.vary==='rand'?randomPicks(n):sh.vary==='next'?Array.from({length:n},(_,i)=>ord[(pos+i)%ord.length]):[at];
     let pale=0,total=0;
     used.forEach(i=>L[i].forEach(x=>{const v=parseInt(x.c.slice(1),16),r=(v>>16&255)/255,g=(v>>8&255)/255,b=(v&255)/255;
@@ -1135,7 +819,6 @@ start(loadSaved());
 ['input','change','click','pointerup'].forEach(t=>document.addEventListener(t,saveSoon,true));
 addEventListener('pagehide',save);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')save()});
-})();
 </script>
 </body>
 </html>
