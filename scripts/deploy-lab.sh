@@ -21,8 +21,10 @@ stage_dir="$root/.deploy"
 dest="$stage_dir/labs/$slug"
 
 stage() {
-  # The page, its icon, the fonts with their licenses, and the Labs images.
+  # The page, its modules, its icon, the fonts with their licenses, and the Labs images.
   cp index.html favicon.svg preview.webp og.jpg "$dest/"
+  mkdir -p "$dest/src"
+  cp src/*.js "$dest/src/"
   mkdir -p "$dest/fonts"
   cp fonts/*.woff2 fonts/*-LICENSE.txt "$dest/fonts/"
 }
@@ -45,7 +47,7 @@ fi
 printf '{"updated": "%s"}\n' "$updated" > "$dest/lab.json"
 
 # The Labs page and link previews need these files.
-for required in index.html preview.webp og.jpg; do
+for required in index.html src/index.js preview.webp og.jpg; do
   if [[ ! -f "$dest/$required" ]]; then
     echo "Error: $required isn't staged. Add it in stage()." >&2
     exit 1

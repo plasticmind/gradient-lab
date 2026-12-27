@@ -3,3 +3,5 @@
 .DS_Store
 raw.png
 HANDOFF.md
+node_modules/
+.shots/

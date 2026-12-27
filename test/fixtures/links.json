@@ -1,0 +1,3866 @@
+[
+ {
+  "name": "defaults",
+  "hash": "v1-eyJzIjpbImJsZWVkIiwiZG93biIsIiNmMmVmZTkiLDUsIm9uZSIsMCwwLDMsMTAwLDEwLDcsIm5vcm1hbCIsIndyYXAiLCJyb3VuZCIsMywic3F1YXJlIl0sInQiOls0MCwwLjQsMC44NSwwLjMsNCwic3JnYiIsMCwibm9uZSIsMywwLjQ1LCIjZmZmZmZmIiwibm9ybWFsIiw0NV0sImciOlsiZTlhNmM0MDAzZmFlOWEwbTFkODZiODFjM2IyZjdhMjAyYTFhMWEycyJdLCJtIjoiMCIsInAiOlsibGFiIiwxLDEwMCwwLDYsMCwxOSw4OCwwLC00LDBdfQ",
+  "opens": {
+   "view": "lab",
+   "mark": true,
+   "wall": {
+    "phone": {
+     "scale": 100,
+     "x": 0,
+     "y": 6,
+     "rotate": false,
+     "clock": 19
+    },
+    "mac": {
+     "scale": 88,
+     "x": 0,
+     "y": -4,
+     "rotate": false
+    }
+   },
+   "shape": {
+    "kind": "bleed",
+    "fill": "down",
+    "ground": "#f2efe9",
+    "count": 5,
+    "vary": "one",
+    "shift": 0,
+    "rows": 3,
+    "stagger": 0,
+    "gap": 3,
+    "round": 100,
+    "margin": 10,
+    "rseed": 7,
+    "blend": "normal",
+    "seam": "wrap",
+    "corner": "round",
+    "aspect": "square"
+   },
+   "tex": {
+    "scatter": 40,
+    "grain": 0.4,
+    "fine": 0.85,
+    "tint": 0.3,
+    "seed": 4,
+    "space": "srgb",
+    "fade": 0,
+    "screen": "none",
+    "ssize": 3,
+    "sstr": 0.45,
+    "scolor": "#ffffff",
+    "sblend": "normal",
+    "sangle": 45
+   },
+   "gradient": [
+    {
+     "c": "#e9a6c4",
+     "p": 0
+    },
+    {
+     "c": "#3fae9a",
+     "p": 22
+    },
+    {
+     "c": "#1d86b8",
+     "p": 48
+    },
+    {
+     "c": "#3b2f7a",
+     "p": 72
+    },
+    {
+     "c": "#2a1a1a",
+     "p": 100
+    }
+   ],
+   "name": "Coney Island Dusk"
+  }
+ },
+ {
+  "name": "surprise-1",
+  "hash": "v1-eyJzIjpbInBpbGxzIiwiYWNyb3NzIiwiI2MyYzhjOCIsNywib25lIiwzMSwxNSwzLDEwMCwxMCwxOTIwNCwibm9ybWFsIiwid3JhcCIsInJvdW5kIiw0LCJzcXVhcmUiXSwidCI6WzAsMC4wNSwwLjg1LDAsMTkwLCJzcmdiIiwwLCJsaW5lcyIsMywwLjIsIiNmZmZmZmYiLCJub3JtYWwiLDBdLCJnIjpbIjhmYTZmZjAwMWY1ZmUwMTQyYTBhMTQxcWY1M2IzNjI4ZmY3YTJlMnMiXSwibSI6IjAiLCJwIjpbImxhYiIsMSwxMDAsMCw2LDAsMTksODgsMCwtNCwwXX0",
+  "opens": {
+   "view": "lab",
+   "mark": true,
+   "wall": {
+    "phone": {
+     "scale": 100,
+     "x": 0,
+     "y": 6,
+     "rotate": false,
+     "clock": 19
+    },
+    "mac": {
+     "scale": 88,
+     "x": 0,
+     "y": -4,
+     "rotate": false
+    }
+   },
+   "shape": {
+    "kind": "pills",
+    "fill": "across",
+    "ground": "#c2c8c8",
+    "count": 7,
+    "vary": "one",
+    "shift": 31,
+    "rows": 4,
+    "stagger": 15,
+    "gap": 3,
+    "round": 100,
+    "margin": 10,
+    "rseed": 19204,
+    "blend": "normal",
+    "seam": "wrap",
+    "corner": "round",
+    "aspect": "square"
+   },
+   "tex": {
+    "scatter": 0,
+    "grain": 0.05,
+    "fine": 0.85,
+    "tint": 0,
+    "seed": 190,
+    "space": "srgb",
+    "fade": 0,
+    "screen": "lines",
+    "ssize": 3,
+    "sstr": 0.2,
+    "scolor": "#ffffff",
+    "sblend": "normal",
+    "sangle": 0
+   },
+   "gradient": [
+    {
+     "c": "#8fa6ff",
+     "p": 0
+    },
+    {
+     "c": "#1f5fe0",
+     "p": 40
+    },
+    {
+     "c": "#2a0a14",
+     "p": 62
+    },
+    {
+     "c": "#f53b36",
+     "p": 80
+    },
+    {
+     "c": "#ff7a2e",
+     "p": 100
+    }
+   ],
+   "name": "Shea Stadium"
+  }
+ },
+ {
+  "name": "surprise-2",
+  "hash": "v1-eyJzIjpbInBpbGxzIiwiYWNyb3NzIiwiI2MyYzhjOCIsNSwib25lIiw4MCwxNywzLDEwMCw5LDQzNTIxLCJub3JtYWwiLCJ3cmFwIiwicm91bmQiLDIsInNxdWFyZSJdLCJ0IjpbMzIsMC4zMywwLjg1LDAuMTMsMSwic3JnYiIsMCwibm9uZSIsMywwLjQ1LCIjZmZmZmZmIiwibm9ybWFsIiw0NV0sImciOlsiZjlhOWQyMDBmZjRmYjAwdTFmNWZlMDF5MmEwYTE0MnMiXSwibSI6IjAiLCJwIjpbImxhYiIsMSwxMDAsMCw2LDAsMTksODgsMCwtNCwwXX0",
+  "opens": {
+   "view": "lab",
+   "mark": true,
+   "wall": {
+    "phone": {
+     "scale": 100,
+     "x": 0,
+     "y": 6,
+     "rotate": false,
+     "clock": 19
+    },
+    "mac": {
+     "scale": 88,
+     "x": 0,
+     "y": -4,
+     "rotate": false
+    }
+   },
+   "shape": {
+    "kind": "pills",
+    "fill": "across",
+    "ground": "#c2c8c8",
+    "count": 5,
+    "vary": "one",
+    "shift": 80,
+    "rows": 2,
+    "stagger": 17,
+    "gap": 3,
+    "round": 100,
+    "margin": 9,
+    "rseed": 43521,
+    "blend": "normal",
+    "seam": "wrap",
+    "corner": "round",
+    "aspect": "square"
+   },
+   "tex": {
+    "scatter": 32,
+    "grain": 0.33,
+    "fine": 0.85,
+    "tint": 0.13,
+    "seed": 1,
+    "space": "srgb",
+    "fade": 0,
+    "screen": "none",
+    "ssize": 3,
+    "sstr": 0.45,
+    "scolor": "#ffffff",
+    "sblend": "normal",
+    "sangle": 45
+   },
+   "gradient": [
+    {
+     "c": "#f9a9d2",
+     "p": 0
+    },
+    {
+     "c": "#ff4fb0",
+     "p": 30
+    },
+    {
+     "c": "#1f5fe0",
+     "p": 70
+    },
+    {
+     "c": "#2a0a14",
+     "p": 100
+    }
+   ],
+   "name": "Pink Moon over Astoria"
+  }
+ },
+ {
+  "name": "surprise-3",
+  "hash": "v1-eyJzIjpbInBpbGxzIiwiZG93biIsIiMxYTFhMWEiLDQsInJhbmQiLDM1LDAsMywxMDAsOSw3MzMwNywibm9ybWFsIiwid3JhcCIsInJvdW5kIiw0LCJzcXVhcmUiXSwidCI6WzAsMC4wNiwwLjg1LDAsMzE1LCJzcmdiIiwwLCJkb3RzIiwyLDAuNjQsIiMyYTBhMTQiLCJtdWx0aXBseSIsMTVdLCJnIjpbIjJhMGExNDAwMmEwYTE0MHVmZmYwYzgxNmZmYjgzZDFvZmY3YTJlMnMiLCJmZjdhMmUwMGZmYjgzZDBrZmZmMGM4MTRmOWE5ZDIxb2ZmNGZiMDI4MmEwYTE0MnMiLCIyYTBhMTQwMGY1M2IzNjE5ZmY0ZmIwMjNmOWE5ZDIycyIsIjJhMGExNDAwMWY2YjM2MHoyZGI4M2Exb2ZmZjBjODJkZjlhOWQyMnMiXSwibSI6IjAxMjMiLCJwIjpbImxhYiIsMSwxMDAsMCw2LDAsMTksODgsMCwtNCwwXX0",
+  "opens": {
+   "view": "lab",
+   "mark": true,
+   "wall": {
+    "phone": {
+     "scale": 100,
+     "x": 0,
+     "y": 6,
+     "rotate": false,
+     "clock": 19
+    },
+    "mac": {
+     "scale": 88,
+     "x": 0,
+     "y": -4,
+     "rotate": false
+    }
+   },
+   "shape": {
+    "kind": "pills",
+    "fill": "down",
+    "ground": "#1a1a1a",
+    "count": 4,
+    "vary": "saved",
+    "shift": 35,
+    "rows": 4,
+    "stagger": 0,
+    "gap": 3,
+    "round": 100,
+    "margin": 9,
+    "rseed": 73307,
+    "blend": "normal",
+    "seam": "wrap",
+    "corner": "round",
+    "aspect": "square",
+    "saved": [
+     [
+      {
+       "c": "#2a0a14",
+       "p": 0
+      },
+      {
+       "c": "#2a0a14",
+       "p": 30
+      },
+      {
+       "c": "#fff0c8",
+       "p": 42
+      },
+      {
+       "c": "#ffb83d",
+       "p": 60
+      },
+      {
+       "c": "#ff7a2e",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#ff7a2e",
+       "p": 0
+      },
+      {
+       "c": "#ffb83d",
+       "p": 20
+      },
+      {
+       "c": "#fff0c8",
+       "p": 40
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 60
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 80
+      },
+      {
+       "c": "#2a0a14",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#2a0a14",
+       "p": 0
+      },
+      {
+       "c": "#f53b36",
+       "p": 45
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 75
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#2a0a14",
+       "p": 0
+      },
+      {
+       "c": "#1f6b36",
+       "p": 35
+      },
+      {
+       "c": "#2db83a",
+       "p": 60
+      },
+      {
+       "c": "#fff0c8",
+       "p": 85
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 100
+      }
+     ]
+    ]
+   },
+   "tex": {
+    "scatter": 0,
+    "grain": 0.06,
+    "fine": 0.85,
+    "tint": 0,
+    "seed": 315,
+    "space": "srgb",
+    "fade": 0,
+    "screen": "dots",
+    "ssize": 2,
+    "sstr": 0.64,
+    "scolor": "#2a0a14",
+    "sblend": "multiply",
+    "sangle": 15
+   },
+   "gradient": [
+    {
+     "c": "#2a0a14",
+     "p": 0
+    },
+    {
+     "c": "#2a0a14",
+     "p": 30
+    },
+    {
+     "c": "#fff0c8",
+     "p": 42
+    },
+    {
+     "c": "#ffb83d",
+     "p": 60
+    },
+    {
+     "c": "#ff7a2e",
+     "p": 100
+    }
+   ],
+   "name": "Chocolate Egg Cream"
+  }
+ },
+ {
+  "name": "surprise-4",
+  "hash": "v1-eyJzIjpbInBpbGxzIiwiYWNyb3NzIiwiIzFhMWExYSIsNywicmFuZCIsMjcsMCwxLjUsMTAwLDksNDY0NCwibm9ybWFsIiwid3JhcCIsInJvdW5kIiwzLCJzcXVhcmUiXSwidCI6WzAsMC40NywwLjkyLDAsNzA4LCJzcmdiIiw0Niwibm9uZSIsMywwLjQ1LCIjZmZmZmZmIiwibm9ybWFsIiw0NV0sImciOlsiZmY3YTJlMDBmZmI4M2Qwa2ZmZjBjODE0ZjlhOWQyMW9mZjRmYjAyODJhMGExNDJzIiwiMmEwYTE0MDAxZjZiMzYwejJkYjgzYTFvZmZmMGM4MmRmOWE5ZDIycyIsImY5YTlkMjAwZmY0ZmIwMHUxZjVmZTAxeTJhMGExNDJzIiwiYzA3MGY1MDA4YTg0MTAwczAwMDAwMDFjMDAwMDAwMWgxZjVjZjAxdzhmOGZmNTJkZjBiMGMwMnMiLCJmNmI4ZTAwMGI3OWNmMDBmMWEyZmU2MTIxYTFmNWMxbzJhMTcxMjI4MDcwNDE4MnMiLCIxZTFlMWMwMDFmNWZlMDE0OGZhNmZmMXlmOWE5ZDIycyIsImZmZjBjODAwZmZiODNkMHAyZGI4M2ExbzFmNmIzNjJzIl0sIm0iOiIwMTIzNDU2IiwicCI6WyJsYWIiLDEsMTAwLDAsNiwwLDE5LDg4LDAsLTQsMF19",
+  "opens": {
+   "view": "lab",
+   "mark": true,
+   "wall": {
+    "phone": {
+     "scale": 100,
+     "x": 0,
+     "y": 6,
+     "rotate": false,
+     "clock": 19
+    },
+    "mac": {
+     "scale": 88,
+     "x": 0,
+     "y": -4,
+     "rotate": false
+    }
+   },
+   "shape": {
+    "kind": "pills",
+    "fill": "across",
+    "ground": "#1a1a1a",
+    "count": 7,
+    "vary": "saved",
+    "shift": 27,
+    "rows": 3,
+    "stagger": 0,
+    "gap": 1.5,
+    "round": 100,
+    "margin": 9,
+    "rseed": 4644,
+    "blend": "normal",
+    "seam": "wrap",
+    "corner": "round",
+    "aspect": "square",
+    "saved": [
+     [
+      {
+       "c": "#ff7a2e",
+       "p": 0
+      },
+      {
+       "c": "#ffb83d",
+       "p": 20
+      },
+      {
+       "c": "#fff0c8",
+       "p": 40
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 60
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 80
+      },
+      {
+       "c": "#2a0a14",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#2a0a14",
+       "p": 0
+      },
+      {
+       "c": "#1f6b36",
+       "p": 35
+      },
+      {
+       "c": "#2db83a",
+       "p": 60
+      },
+      {
+       "c": "#fff0c8",
+       "p": 85
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#f9a9d2",
+       "p": 0
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 30
+      },
+      {
+       "c": "#1f5fe0",
+       "p": 70
+      },
+      {
+       "c": "#2a0a14",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#c070f5",
+       "p": 0
+      },
+      {
+       "c": "#8a8410",
+       "p": 28
+      },
+      {
+       "c": "#000000",
+       "p": 48
+      },
+      {
+       "c": "#000000",
+       "p": 53
+      },
+      {
+       "c": "#1f5cf0",
+       "p": 68
+      },
+      {
+       "c": "#8f8ff5",
+       "p": 85
+      },
+      {
+       "c": "#f0b0c0",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#f6b8e0",
+       "p": 0
+      },
+      {
+       "c": "#b79cf0",
+       "p": 15
+      },
+      {
+       "c": "#1a2fe6",
+       "p": 38
+      },
+      {
+       "c": "#1a1f5c",
+       "p": 60
+      },
+      {
+       "c": "#2a1712",
+       "p": 80
+      },
+      {
+       "c": "#070418",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#1e1e1c",
+       "p": 0
+      },
+      {
+       "c": "#1f5fe0",
+       "p": 40
+      },
+      {
+       "c": "#8fa6ff",
+       "p": 70
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#fff0c8",
+       "p": 0
+      },
+      {
+       "c": "#ffb83d",
+       "p": 25
+      },
+      {
+       "c": "#2db83a",
+       "p": 60
+      },
+      {
+       "c": "#1f6b36",
+       "p": 100
+      }
+     ]
+    ]
+   },
+   "tex": {
+    "scatter": 0,
+    "grain": 0.47,
+    "fine": 0.92,
+    "tint": 0,
+    "seed": 708,
+    "space": "srgb",
+    "fade": 46,
+    "screen": "none",
+    "ssize": 3,
+    "sstr": 0.45,
+    "scolor": "#ffffff",
+    "sblend": "normal",
+    "sangle": 45
+   },
+   "gradient": [
+    {
+     "c": "#ff7a2e",
+     "p": 0
+    },
+    {
+     "c": "#ffb83d",
+     "p": 20
+    },
+    {
+     "c": "#fff0c8",
+     "p": 40
+    },
+    {
+     "c": "#f9a9d2",
+     "p": 60
+    },
+    {
+     "c": "#ff4fb0",
+     "p": 80
+    },
+    {
+     "c": "#2a0a14",
+     "p": 100
+    }
+   ],
+   "name": "Sunset Park"
+  }
+ },
+ {
+  "name": "surprise-5",
+  "hash": "v1-eyJzIjpbImNvbHVtbnMiLCJkb3duIiwiI2YyZWZlOSIsNiwicmFuZCIsOTYsMTcsMS41LDEwMCwxMyw2MzU5OSwibm9ybWFsIiwid3JhcCIsInJvdW5kIiw1LCJzcXVhcmUiXSwidCI6WzAsMC4wNiwwLjg1LDAsMTAxLCJzcmdiIiwwLCJkb3RzIiwzLDAuNjIsIiMyYTBhMTQiLCJtdWx0aXBseSIsMTVdLCJnIjpbImYwZDgwYTAwZmY3YTBhMGs1YTEwMDUxMDAwMDAwMDE4MDAwMDAwMWcyYTE0ZDgxdDJhNTBmMDI4OGViMGY1MnMiLCIxZTFlMWMwMDFmNWZlMDE0OGZhNmZmMXlmOWE5ZDIycyIsIjJkYjgzYTAwMWY2YjM2MTkxZTFlMWMycyIsIjAwMDAwMDAwNWExNDA4MG1kODNhMGExZWZmOGEwYTIzZjBhMGIwMmljOGEwZjAycyIsImZmNGZiMDAwZjlhOWQyMGs4ZmE2ZmYxZTFmNWZlMDJzIiwiZDBkMGQ4MDA3YWIwZjAwZjJhNjBhODB6MmEwZjA1MWViODVhMTQyNmUwYzhjMDJzIl0sIm0iOiIwMTIzNDUiLCJwIjpbImxhYiIsMSwxMDAsMCw2LDAsMTksODgsMCwtNCwwXX0",
+  "opens": {
+   "view": "lab",
+   "mark": true,
+   "wall": {
+    "phone": {
+     "scale": 100,
+     "x": 0,
+     "y": 6,
+     "rotate": false,
+     "clock": 19
+    },
+    "mac": {
+     "scale": 88,
+     "x": 0,
+     "y": -4,
+     "rotate": false
+    }
+   },
+   "shape": {
+    "kind": "columns",
+    "fill": "down",
+    "ground": "#f2efe9",
+    "count": 6,
+    "vary": "saved",
+    "shift": 96,
+    "rows": 5,
+    "stagger": 17,
+    "gap": 1.5,
+    "round": 100,
+    "margin": 13,
+    "rseed": 63599,
+    "blend": "normal",
+    "seam": "wrap",
+    "corner": "round",
+    "aspect": "square",
+    "saved": [
+     [
+      {
+       "c": "#f0d80a",
+       "p": 0
+      },
+      {
+       "c": "#ff7a0a",
+       "p": 20
+      },
+      {
+       "c": "#5a1005",
+       "p": 36
+      },
+      {
+       "c": "#000000",
+       "p": 44
+      },
+      {
+       "c": "#000000",
+       "p": 52
+      },
+      {
+       "c": "#2a14d8",
+       "p": 65
+      },
+      {
+       "c": "#2a50f0",
+       "p": 80
+      },
+      {
+       "c": "#8eb0f5",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#1e1e1c",
+       "p": 0
+      },
+      {
+       "c": "#1f5fe0",
+       "p": 40
+      },
+      {
+       "c": "#8fa6ff",
+       "p": 70
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#2db83a",
+       "p": 0
+      },
+      {
+       "c": "#1f6b36",
+       "p": 45
+      },
+      {
+       "c": "#1e1e1c",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#000000",
+       "p": 0
+      },
+      {
+       "c": "#5a1408",
+       "p": 22
+      },
+      {
+       "c": "#d83a0a",
+       "p": 50
+      },
+      {
+       "c": "#ff8a0a",
+       "p": 75
+      },
+      {
+       "c": "#f0a0b0",
+       "p": 90
+      },
+      {
+       "c": "#c8a0f0",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#ff4fb0",
+       "p": 0
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 20
+      },
+      {
+       "c": "#8fa6ff",
+       "p": 50
+      },
+      {
+       "c": "#1f5fe0",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#d0d0d8",
+       "p": 0
+      },
+      {
+       "c": "#7ab0f0",
+       "p": 15
+      },
+      {
+       "c": "#2a60a8",
+       "p": 35
+      },
+      {
+       "c": "#2a0f05",
+       "p": 50
+      },
+      {
+       "c": "#b85a14",
+       "p": 78
+      },
+      {
+       "c": "#e0c8c0",
+       "p": 100
+      }
+     ]
+    ]
+   },
+   "tex": {
+    "scatter": 0,
+    "grain": 0.06,
+    "fine": 0.85,
+    "tint": 0,
+    "seed": 101,
+    "space": "srgb",
+    "fade": 0,
+    "screen": "dots",
+    "ssize": 3,
+    "sstr": 0.62,
+    "scolor": "#2a0a14",
+    "sblend": "multiply",
+    "sangle": 15
+   },
+   "gradient": [
+    {
+     "c": "#f0d80a",
+     "p": 0
+    },
+    {
+     "c": "#ff7a0a",
+     "p": 20
+    },
+    {
+     "c": "#5a1005",
+     "p": 36
+    },
+    {
+     "c": "#000000",
+     "p": 44
+    },
+    {
+     "c": "#000000",
+     "p": 52
+    },
+    {
+     "c": "#2a14d8",
+     "p": 65
+    },
+    {
+     "c": "#2a50f0",
+     "p": 80
+    },
+    {
+     "c": "#8eb0f5",
+     "p": 100
+    }
+   ],
+   "name": "Taxi at Midnight"
+  }
+ },
+ {
+  "name": "surprise-6",
+  "hash": "v1-eyJzIjpbInBpbGxzIiwiYWNyb3NzIiwiIzFhMWExYSIsNiwib25lIiw1NSwyMCwzLDEwMCwxMSw0NTIzNywibm9ybWFsIiwid3JhcCIsInJvdW5kIiw1LCJzcXVhcmUiXSwidCI6WzAsMC4wNiwwLjg1LDAsMzg4LCJzcmdiIiwwLCJkb3RzIiwyLDAuNDUsIiMyYTBhMTQiLCJtdWx0aXBseSIsMzBdLCJnIjpbIjFmNmIzNjAwMmEwYTE0MHVmNTNiMzYxb2ZmYjgzZDJzIl0sIm0iOiIwIiwicCI6WyJsYWIiLDEsMTAwLDAsNiwwLDE5LDg4LDAsLTQsMF19",
+  "opens": {
+   "view": "lab",
+   "mark": true,
+   "wall": {
+    "phone": {
+     "scale": 100,
+     "x": 0,
+     "y": 6,
+     "rotate": false,
+     "clock": 19
+    },
+    "mac": {
+     "scale": 88,
+     "x": 0,
+     "y": -4,
+     "rotate": false
+    }
+   },
+   "shape": {
+    "kind": "pills",
+    "fill": "across",
+    "ground": "#1a1a1a",
+    "count": 6,
+    "vary": "one",
+    "shift": 55,
+    "rows": 5,
+    "stagger": 20,
+    "gap": 3,
+    "round": 100,
+    "margin": 11,
+    "rseed": 45237,
+    "blend": "normal",
+    "seam": "wrap",
+    "corner": "round",
+    "aspect": "square"
+   },
+   "tex": {
+    "scatter": 0,
+    "grain": 0.06,
+    "fine": 0.85,
+    "tint": 0,
+    "seed": 388,
+    "space": "srgb",
+    "fade": 0,
+    "screen": "dots",
+    "ssize": 2,
+    "sstr": 0.45,
+    "scolor": "#2a0a14",
+    "sblend": "multiply",
+    "sangle": 30
+   },
+   "gradient": [
+    {
+     "c": "#1f6b36",
+     "p": 0
+    },
+    {
+     "c": "#2a0a14",
+     "p": 30
+    },
+    {
+     "c": "#f53b36",
+     "p": 60
+    },
+    {
+     "c": "#ffb83d",
+     "p": 100
+    }
+   ],
+   "name": "Feast of San Gennaro"
+  }
+ },
+ {
+  "name": "surprise-7",
+  "hash": "v1-eyJzIjpbInBpbGxzIiwiYWNyb3NzIiwiIzFhMWExYSIsNiwicmFuZCIsOTksMCwzLDEwMCwxMyw1OTc0Miwibm9ybWFsIiwid3JhcCIsInJvdW5kIiwzLCJzcXVhcmUiXSwidCI6WzAsMC40MywxLjA5LDAsODc2LCJzcmdiIiw0OCwibm9uZSIsMywwLjQ1LCIjZmZmZmZmIiwibm9ybWFsIiw0NV0sImciOlsiZmZiMDUwMDBmMDhhNDAwcGIwNGE1MDFjNmEwYTZhMXQzYTBhNDAyYTFmMGEyODJzIiwiMGEwZjE0MDAzYTRhNmEwcDZhOGFiODE5ZjBhMDYwMXdmMDhhNDAycyIsImY5YTlkMjAwZmZmMGM4MGtmZmI4M2QxOWY1M2IzNjIzMmEwYTE0MnMiLCIxZjVmZTAwMDhmYTZmZjBwZmY0ZmIwMW9mNTNiMzYycyIsIjJkYjgzYTAwMWY2YjM2MTkxZTFlMWMycyIsImZmN2EyZTAwZmZiODNkMGtmZmYwYzgxNGY5YTlkMjFvZmY0ZmIwMjgyYTBhMTQycyJdLCJtIjoiMDEyMzQ1IiwicCI6WyJsYWIiLDEsMTAwLDAsNiwwLDE5LDg4LDAsLTQsMF19",
+  "opens": {
+   "view": "lab",
+   "mark": true,
+   "wall": {
+    "phone": {
+     "scale": 100,
+     "x": 0,
+     "y": 6,
+     "rotate": false,
+     "clock": 19
+    },
+    "mac": {
+     "scale": 88,
+     "x": 0,
+     "y": -4,
+     "rotate": false
+    }
+   },
+   "shape": {
+    "kind": "pills",
+    "fill": "across",
+    "ground": "#1a1a1a",
+    "count": 6,
+    "vary": "saved",
+    "shift": 99,
+    "rows": 3,
+    "stagger": 0,
+    "gap": 3,
+    "round": 100,
+    "margin": 13,
+    "rseed": 59742,
+    "blend": "normal",
+    "seam": "wrap",
+    "corner": "round",
+    "aspect": "square",
+    "saved": [
+     [
+      {
+       "c": "#ffb050",
+       "p": 0
+      },
+      {
+       "c": "#f08a40",
+       "p": 25
+      },
+      {
+       "c": "#b04a50",
+       "p": 48
+      },
+      {
+       "c": "#6a0a6a",
+       "p": 65
+      },
+      {
+       "c": "#3a0a40",
+       "p": 82
+      },
+      {
+       "c": "#1f0a28",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#0a0f14",
+       "p": 0
+      },
+      {
+       "c": "#3a4a6a",
+       "p": 25
+      },
+      {
+       "c": "#6a8ab8",
+       "p": 45
+      },
+      {
+       "c": "#f0a060",
+       "p": 68
+      },
+      {
+       "c": "#f08a40",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#f9a9d2",
+       "p": 0
+      },
+      {
+       "c": "#fff0c8",
+       "p": 20
+      },
+      {
+       "c": "#ffb83d",
+       "p": 45
+      },
+      {
+       "c": "#f53b36",
+       "p": 75
+      },
+      {
+       "c": "#2a0a14",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#1f5fe0",
+       "p": 0
+      },
+      {
+       "c": "#8fa6ff",
+       "p": 25
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 60
+      },
+      {
+       "c": "#f53b36",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#2db83a",
+       "p": 0
+      },
+      {
+       "c": "#1f6b36",
+       "p": 45
+      },
+      {
+       "c": "#1e1e1c",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#ff7a2e",
+       "p": 0
+      },
+      {
+       "c": "#ffb83d",
+       "p": 20
+      },
+      {
+       "c": "#fff0c8",
+       "p": 40
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 60
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 80
+      },
+      {
+       "c": "#2a0a14",
+       "p": 100
+      }
+     ]
+    ]
+   },
+   "tex": {
+    "scatter": 0,
+    "grain": 0.43,
+    "fine": 1.09,
+    "tint": 0,
+    "seed": 876,
+    "space": "srgb",
+    "fade": 48,
+    "screen": "none",
+    "ssize": 3,
+    "sstr": 0.45,
+    "scolor": "#ffffff",
+    "sblend": "normal",
+    "sangle": 45
+   },
+   "gradient": [
+    {
+     "c": "#ffb050",
+     "p": 0
+    },
+    {
+     "c": "#f08a40",
+     "p": 25
+    },
+    {
+     "c": "#b04a50",
+     "p": 48
+    },
+    {
+     "c": "#6a0a6a",
+     "p": 65
+    },
+    {
+     "c": "#3a0a40",
+     "p": 82
+    },
+    {
+     "c": "#1f0a28",
+     "p": 100
+    }
+   ],
+   "name": "Harlem Nocturne"
+  }
+ },
+ {
+  "name": "surprise-8",
+  "hash": "v1-eyJzIjpbImNpcmNsZXMiLCJkb3duIiwiI2Q5ZDRjZiIsMywicmFuZCIsNDgsMCwxLjUsMTAwLDEyLDIyMjYxLCJub3JtYWwiLCJ3cmFwIiwicm91bmQiLDUsInNxdWFyZSJdLCJ0IjpbMCwwLjU1LDEuMTcsMCwzNjksInNyZ2IiLDAsIm5vbmUiLDMsMC40NSwiI2ZmZmZmZiIsIm5vcm1hbCIsNDVdLCJnIjpbIjFlMWUxYzAwMWY1ZmUwMTQ4ZmE2ZmYxeWY5YTlkMjJzIiwiZjUzYjM2MDBmZjdhMmUwemZmYjgzZDF0ZmZmMGM4MnMiLCIyYTBhMTQwMDJhMGExNDB1ZmZmMGM4MTZmZmI4M2Qxb2ZmN2EyZTJzIiwiMWY1ZmUwMDA4ZmE2ZmYwcGZmNGZiMDFvZjUzYjM2MnMiLCIxZjZiMzYwMDJhMGExNDB1ZjUzYjM2MW9mZmI4M2QycyIsImZmNGZiMDAwZjlhOWQyMGs4ZmE2ZmYxZTFmNWZlMDJzIiwiMmEwYTE0MDBmNTNiMzYxOWZmNGZiMDIzZjlhOWQyMnMiLCIyYTBhMTQwMDFmNmIzNjB6MmRiODNhMW9mZmYwYzgyZGY5YTlkMjJzIiwiZjlhOWQyMDBmZjRmYjAwdTFmNWZlMDF5MmEwYTE0MnMiLCJmZmYwYzgwMGY5YTlkMjB1ZmY0ZmIwMW9mNTNiMzYycyIsIjFmNWZlMDAwZmY0ZmIwMWVmZmI4M2QycyIsImZmN2EyZTAwZmZiODNkMGtmZmYwYzgxNGY5YTlkMjFvZmY0ZmIwMjgyYTBhMTQycyIsImY5YTlkMjAwZmZmMGM4MGtmZmI4M2QxOWY1M2IzNjIzMmEwYTE0MnMiLCJmZjRhMGEwMGYwOGEyODBtZDhhODMwMTIxZjUwZjUxbzBhMGE1MDJkMDUwMzBmMnMiLCIxZjVmZTAwMDJhMGExNDB6ZmY0ZmIwMWpmOWE5ZDIyM2ZmZjBjODJzIl0sIm0iOiIwMTIzNDU2Nzg5YWJjZGUiLCJwIjpbImxhYiIsMSwxMDAsMCw2LDAsMTksODgsMCwtNCwwXX0",
+  "opens": {
+   "view": "lab",
+   "mark": true,
+   "wall": {
+    "phone": {
+     "scale": 100,
+     "x": 0,
+     "y": 6,
+     "rotate": false,
+     "clock": 19
+    },
+    "mac": {
+     "scale": 88,
+     "x": 0,
+     "y": -4,
+     "rotate": false
+    }
+   },
+   "shape": {
+    "kind": "circles",
+    "fill": "down",
+    "ground": "#d9d4cf",
+    "count": 3,
+    "vary": "saved",
+    "shift": 48,
+    "rows": 5,
+    "stagger": 0,
+    "gap": 1.5,
+    "round": 100,
+    "margin": 12,
+    "rseed": 22261,
+    "blend": "normal",
+    "seam": "wrap",
+    "corner": "round",
+    "aspect": "square",
+    "saved": [
+     [
+      {
+       "c": "#1e1e1c",
+       "p": 0
+      },
+      {
+       "c": "#1f5fe0",
+       "p": 40
+      },
+      {
+       "c": "#8fa6ff",
+       "p": 70
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#f53b36",
+       "p": 0
+      },
+      {
+       "c": "#ff7a2e",
+       "p": 35
+      },
+      {
+       "c": "#ffb83d",
+       "p": 65
+      },
+      {
+       "c": "#fff0c8",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#2a0a14",
+       "p": 0
+      },
+      {
+       "c": "#2a0a14",
+       "p": 30
+      },
+      {
+       "c": "#fff0c8",
+       "p": 42
+      },
+      {
+       "c": "#ffb83d",
+       "p": 60
+      },
+      {
+       "c": "#ff7a2e",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#1f5fe0",
+       "p": 0
+      },
+      {
+       "c": "#8fa6ff",
+       "p": 25
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 60
+      },
+      {
+       "c": "#f53b36",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#1f6b36",
+       "p": 0
+      },
+      {
+       "c": "#2a0a14",
+       "p": 30
+      },
+      {
+       "c": "#f53b36",
+       "p": 60
+      },
+      {
+       "c": "#ffb83d",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#ff4fb0",
+       "p": 0
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 20
+      },
+      {
+       "c": "#8fa6ff",
+       "p": 50
+      },
+      {
+       "c": "#1f5fe0",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#2a0a14",
+       "p": 0
+      },
+      {
+       "c": "#f53b36",
+       "p": 45
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 75
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#2a0a14",
+       "p": 0
+      },
+      {
+       "c": "#1f6b36",
+       "p": 35
+      },
+      {
+       "c": "#2db83a",
+       "p": 60
+      },
+      {
+       "c": "#fff0c8",
+       "p": 85
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#f9a9d2",
+       "p": 0
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 30
+      },
+      {
+       "c": "#1f5fe0",
+       "p": 70
+      },
+      {
+       "c": "#2a0a14",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#fff0c8",
+       "p": 0
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 30
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 60
+      },
+      {
+       "c": "#f53b36",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#1f5fe0",
+       "p": 0
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 50
+      },
+      {
+       "c": "#ffb83d",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#ff7a2e",
+       "p": 0
+      },
+      {
+       "c": "#ffb83d",
+       "p": 20
+      },
+      {
+       "c": "#fff0c8",
+       "p": 40
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 60
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 80
+      },
+      {
+       "c": "#2a0a14",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#f9a9d2",
+       "p": 0
+      },
+      {
+       "c": "#fff0c8",
+       "p": 20
+      },
+      {
+       "c": "#ffb83d",
+       "p": 45
+      },
+      {
+       "c": "#f53b36",
+       "p": 75
+      },
+      {
+       "c": "#2a0a14",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#ff4a0a",
+       "p": 0
+      },
+      {
+       "c": "#f08a28",
+       "p": 22
+      },
+      {
+       "c": "#d8a830",
+       "p": 38
+      },
+      {
+       "c": "#1f50f5",
+       "p": 60
+      },
+      {
+       "c": "#0a0a50",
+       "p": 85
+      },
+      {
+       "c": "#05030f",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#1f5fe0",
+       "p": 0
+      },
+      {
+       "c": "#2a0a14",
+       "p": 35
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 55
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 75
+      },
+      {
+       "c": "#fff0c8",
+       "p": 100
+      }
+     ]
+    ]
+   },
+   "tex": {
+    "scatter": 0,
+    "grain": 0.55,
+    "fine": 1.17,
+    "tint": 0,
+    "seed": 369,
+    "space": "srgb",
+    "fade": 0,
+    "screen": "none",
+    "ssize": 3,
+    "sstr": 0.45,
+    "scolor": "#ffffff",
+    "sblend": "normal",
+    "sangle": 45
+   },
+   "gradient": [
+    {
+     "c": "#1e1e1c",
+     "p": 0
+    },
+    {
+     "c": "#1f5fe0",
+     "p": 40
+    },
+    {
+     "c": "#8fa6ff",
+     "p": 70
+    },
+    {
+     "c": "#f9a9d2",
+     "p": 100
+    }
+   ],
+   "name": "Blue Note"
+  }
+ },
+ {
+  "name": "surprise-9",
+  "hash": "v1-eyJzIjpbImNvbHVtbnMiLCJkb3duIiwiIzFhMWExYSIsOCwicmFuZCIsNzcsMTMsMS41LDEwMCwxMCw3NjQ3Niwibm9ybWFsIiwid3JhcCIsInJvdW5kIiw1LCJzcXVhcmUiXSwidCI6WzcwLDAuNDcsMC44NSwwLjA2LDQ3MCwic3JnYiIsMCwibm9uZSIsMywwLjQ1LCIjZmZmZmZmIiwibm9ybWFsIiw0NV0sImciOlsiMWY1ZmUwMDA4ZmE2ZmYwcGZmNGZiMDFvZjUzYjM2MnMiLCIyYTBhMTQwMDFmNmIzNjB6MmRiODNhMW9mZmYwYzgyZGY5YTlkMjJzIiwiMWY2YjM2MDAyZGI4M2ExNGZmYjgzZDI4ZmZmMGM4MnMiLCJmNmI4ZTAwMGI3OWNmMDBmMWEyZmU2MTIxYTFmNWMxbzJhMTcxMjI4MDcwNDE4MnMiLCJmZjRmYjAwMGY5YTlkMjBrOGZhNmZmMWUxZjVmZTAycyIsIjhmYTZmZjAwMWY1ZmUwMTQyYTBhMTQxcWY1M2IzNjI4ZmY3YTJlMnMiLCJmMGQ4MGEwMGZmN2EwYTBrNWExMDA1MTAwMDAwMDAxODAwMDAwMDFnMmExNGQ4MXQyYTUwZjAyODhlYjBmNTJzIiwiMWUxZTFjMDAxZjVmZTAxNDhmYTZmZjF5ZjlhOWQyMnMiXSwibSI6IjAxMjM0NTY3IiwicCI6WyJsYWIiLDEsMTAwLDAsNiwwLDE5LDg4LDAsLTQsMF19",
+  "opens": {
+   "view": "lab",
+   "mark": true,
+   "wall": {
+    "phone": {
+     "scale": 100,
+     "x": 0,
+     "y": 6,
+     "rotate": false,
+     "clock": 19
+    },
+    "mac": {
+     "scale": 88,
+     "x": 0,
+     "y": -4,
+     "rotate": false
+    }
+   },
+   "shape": {
+    "kind": "columns",
+    "fill": "down",
+    "ground": "#1a1a1a",
+    "count": 8,
+    "vary": "saved",
+    "shift": 77,
+    "rows": 5,
+    "stagger": 13,
+    "gap": 1.5,
+    "round": 100,
+    "margin": 10,
+    "rseed": 76476,
+    "blend": "normal",
+    "seam": "wrap",
+    "corner": "round",
+    "aspect": "square",
+    "saved": [
+     [
+      {
+       "c": "#1f5fe0",
+       "p": 0
+      },
+      {
+       "c": "#8fa6ff",
+       "p": 25
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 60
+      },
+      {
+       "c": "#f53b36",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#2a0a14",
+       "p": 0
+      },
+      {
+       "c": "#1f6b36",
+       "p": 35
+      },
+      {
+       "c": "#2db83a",
+       "p": 60
+      },
+      {
+       "c": "#fff0c8",
+       "p": 85
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#1f6b36",
+       "p": 0
+      },
+      {
+       "c": "#2db83a",
+       "p": 40
+      },
+      {
+       "c": "#ffb83d",
+       "p": 80
+      },
+      {
+       "c": "#fff0c8",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#f6b8e0",
+       "p": 0
+      },
+      {
+       "c": "#b79cf0",
+       "p": 15
+      },
+      {
+       "c": "#1a2fe6",
+       "p": 38
+      },
+      {
+       "c": "#1a1f5c",
+       "p": 60
+      },
+      {
+       "c": "#2a1712",
+       "p": 80
+      },
+      {
+       "c": "#070418",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#ff4fb0",
+       "p": 0
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 20
+      },
+      {
+       "c": "#8fa6ff",
+       "p": 50
+      },
+      {
+       "c": "#1f5fe0",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#8fa6ff",
+       "p": 0
+      },
+      {
+       "c": "#1f5fe0",
+       "p": 40
+      },
+      {
+       "c": "#2a0a14",
+       "p": 62
+      },
+      {
+       "c": "#f53b36",
+       "p": 80
+      },
+      {
+       "c": "#ff7a2e",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#f0d80a",
+       "p": 0
+      },
+      {
+       "c": "#ff7a0a",
+       "p": 20
+      },
+      {
+       "c": "#5a1005",
+       "p": 36
+      },
+      {
+       "c": "#000000",
+       "p": 44
+      },
+      {
+       "c": "#000000",
+       "p": 52
+      },
+      {
+       "c": "#2a14d8",
+       "p": 65
+      },
+      {
+       "c": "#2a50f0",
+       "p": 80
+      },
+      {
+       "c": "#8eb0f5",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#1e1e1c",
+       "p": 0
+      },
+      {
+       "c": "#1f5fe0",
+       "p": 40
+      },
+      {
+       "c": "#8fa6ff",
+       "p": 70
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 100
+      }
+     ]
+    ]
+   },
+   "tex": {
+    "scatter": 70,
+    "grain": 0.47,
+    "fine": 0.85,
+    "tint": 0.06,
+    "seed": 470,
+    "space": "srgb",
+    "fade": 0,
+    "screen": "none",
+    "ssize": 3,
+    "sstr": 0.45,
+    "scolor": "#ffffff",
+    "sblend": "normal",
+    "sangle": 45
+   },
+   "gradient": [
+    {
+     "c": "#1f5fe0",
+     "p": 0
+    },
+    {
+     "c": "#8fa6ff",
+     "p": 25
+    },
+    {
+     "c": "#ff4fb0",
+     "p": 60
+    },
+    {
+     "c": "#f53b36",
+     "p": 100
+    }
+   ],
+   "name": "Times Square"
+  }
+ },
+ {
+  "name": "surprise-10",
+  "hash": "v1-eyJzIjpbInJpbmdzIiwiYWNyb3NzIiwiIzFhMWExYSIsNiwib25lIiw4MiwwLDMsMTAwLDEyLDQwNjUxLCJub3JtYWwiLCJ3cmFwIiwicm91bmQiLDMsInNxdWFyZSJdLCJ0IjpbMzYsMC4zOSwwLjg1LDAuMDcsNDY2LCJzcmdiIiwwLCJub25lIiwzLDAuNDUsIiNmZmZmZmYiLCJub3JtYWwiLDQ1XSwiZyI6WyJmZmYwYzgwMGY5YTlkMjB1ZmY0ZmIwMW9mNTNiMzYycyJdLCJtIjoiMCIsInAiOlsibGFiIiwxLDEwMCwwLDYsMCwxOSw4OCwwLC00LDBdfQ",
+  "opens": {
+   "view": "lab",
+   "mark": true,
+   "wall": {
+    "phone": {
+     "scale": 100,
+     "x": 0,
+     "y": 6,
+     "rotate": false,
+     "clock": 19
+    },
+    "mac": {
+     "scale": 88,
+     "x": 0,
+     "y": -4,
+     "rotate": false
+    }
+   },
+   "shape": {
+    "kind": "rings",
+    "fill": "across",
+    "ground": "#1a1a1a",
+    "count": 6,
+    "vary": "one",
+    "shift": 82,
+    "rows": 3,
+    "stagger": 0,
+    "gap": 3,
+    "round": 100,
+    "margin": 12,
+    "rseed": 40651,
+    "blend": "normal",
+    "seam": "wrap",
+    "corner": "round",
+    "aspect": "square"
+   },
+   "tex": {
+    "scatter": 36,
+    "grain": 0.39,
+    "fine": 0.85,
+    "tint": 0.07,
+    "seed": 466,
+    "space": "srgb",
+    "fade": 0,
+    "screen": "none",
+    "ssize": 3,
+    "sstr": 0.45,
+    "scolor": "#ffffff",
+    "sblend": "normal",
+    "sangle": 45
+   },
+   "gradient": [
+    {
+     "c": "#fff0c8",
+     "p": 0
+    },
+    {
+     "c": "#f9a9d2",
+     "p": 30
+    },
+    {
+     "c": "#ff4fb0",
+     "p": 60
+    },
+    {
+     "c": "#f53b36",
+     "p": 100
+    }
+   ],
+   "name": "Strawberry Fields"
+  }
+ },
+ {
+  "name": "iphone",
+  "hash": "v1-eyJzIjpbImNvbHVtbnMiLCJkb3duIiwiIzFhMWExYSIsNSwicmFuZCIsNDcsMTQsNSwxMDAsMTMsNjEzMjUsIm5vcm1hbCIsIndyYXAiLCJyb3VuZCIsNCwic3F1YXJlIl0sInQiOlswLDAuMDUsMC44NSwwLDQ3LCJzcmdiIiwwLCJsaW5lcyIsMywwLjIxLCIjZmZmZmZmIiwibm9ybWFsIiw5MF0sImciOlsiZjlhOWQyMDBmZjRmYjAwdTFmNWZlMDF5MmEwYTE0MnMiLCIxZjZiMzYwMDJhMGExNDB1ZjUzYjM2MW9mZmI4M2QycyIsImZmZjBjODAwZjlhOWQyMHVmZjRmYjAxb2Y1M2IzNjJzIiwiMWY1ZmUwMDBmZjRmYjAxZWZmYjgzZDJzIiwiMDAwMDA1MDAwYTA1NDAxNDBmMmE1YTIzMmE0YTZhMnMiXSwibSI6IjAxMjM0IiwicCI6WyJwaG9uZSIsMSwxMDAsMCw2LDAsMTksODgsMCwtNCwwXX0",
+  "opens": {
+   "view": "phone",
+   "mark": true,
+   "wall": {
+    "phone": {
+     "scale": 100,
+     "x": 0,
+     "y": 6,
+     "rotate": false,
+     "clock": 19
+    },
+    "mac": {
+     "scale": 88,
+     "x": 0,
+     "y": -4,
+     "rotate": false
+    }
+   },
+   "shape": {
+    "kind": "columns",
+    "fill": "down",
+    "ground": "#1a1a1a",
+    "count": 5,
+    "vary": "saved",
+    "shift": 47,
+    "rows": 4,
+    "stagger": 14,
+    "gap": 5,
+    "round": 100,
+    "margin": 13,
+    "rseed": 61325,
+    "blend": "normal",
+    "seam": "wrap",
+    "corner": "round",
+    "aspect": "square",
+    "saved": [
+     [
+      {
+       "c": "#f9a9d2",
+       "p": 0
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 30
+      },
+      {
+       "c": "#1f5fe0",
+       "p": 70
+      },
+      {
+       "c": "#2a0a14",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#1f6b36",
+       "p": 0
+      },
+      {
+       "c": "#2a0a14",
+       "p": 30
+      },
+      {
+       "c": "#f53b36",
+       "p": 60
+      },
+      {
+       "c": "#ffb83d",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#fff0c8",
+       "p": 0
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 30
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 60
+      },
+      {
+       "c": "#f53b36",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#1f5fe0",
+       "p": 0
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 50
+      },
+      {
+       "c": "#ffb83d",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#000005",
+       "p": 0
+      },
+      {
+       "c": "#0a0540",
+       "p": 40
+      },
+      {
+       "c": "#0f2a5a",
+       "p": 75
+      },
+      {
+       "c": "#2a4a6a",
+       "p": 100
+      }
+     ]
+    ]
+   },
+   "tex": {
+    "scatter": 0,
+    "grain": 0.05,
+    "fine": 0.85,
+    "tint": 0,
+    "seed": 47,
+    "space": "srgb",
+    "fade": 0,
+    "screen": "lines",
+    "ssize": 3,
+    "sstr": 0.21,
+    "scolor": "#ffffff",
+    "sblend": "normal",
+    "sangle": 90
+   },
+   "gradient": [
+    {
+     "c": "#f9a9d2",
+     "p": 0
+    },
+    {
+     "c": "#ff4fb0",
+     "p": 30
+    },
+    {
+     "c": "#1f5fe0",
+     "p": 70
+    },
+    {
+     "c": "#2a0a14",
+     "p": 100
+    }
+   ],
+   "name": "Pink Moon over Astoria"
+  }
+ },
+ {
+  "name": "mac-rotated",
+  "hash": "v1-eyJzIjpbImNpcmNsZXMiLCJkb3duIiwiI2YyZWZlOSIsNCwicmFuZCIsNDEsMCwxLjUsMTAwLDksMTcxNTEsIm5vcm1hbCIsIndyYXAiLCJyb3VuZCIsNCwic3F1YXJlIl0sInQiOlsyNywwLjM2LDAuODUsMC4wNywxMTYsInNyZ2IiLDAsIm5vbmUiLDMsMC40NSwiI2ZmZmZmZiIsIm5vcm1hbCIsNDVdLCJnIjpbIjJkYjgzYTAwMWY2YjM2MTkxZTFlMWMycyIsIjAwMDAwMDAwNWExNDA4MG1kODNhMGExZWZmOGEwYTIzZjBhMGIwMmljOGEwZjAycyIsIjFlMWUxYzAwMWY1ZmUwMTQ4ZmE2ZmYxeWY5YTlkMjJzIiwiMWY1ZmUwMDA4ZmE2ZmYwcGZmNGZiMDFvZjUzYjM2MnMiLCI5MDgwZjUwMDUwMzBlMDBtMDAwMDAwMWMwMDAwMDAxbWEwMTBjODI4ZjBhOGU4MnMiLCJmZmYwYzgwMGY5YTlkMjB1ZmY0ZmIwMW9mNTNiMzYycyIsImY5YTlkMjAwZmZmMGM4MGtmZmI4M2QxOWY1M2IzNjIzMmEwYTE0MnMiLCIwYTBmMTQwMDNhNGE2YTBwNmE4YWI4MTlmMGEwNjAxd2YwOGE0MDJzIiwiZjBkODBhMDBmZjdhMGEwazVhMTAwNTEwMDAwMDAwMTgwMDAwMDAxZzJhMTRkODF0MmE1MGYwMjg4ZWIwZjUycyIsImY2YjhlMDAwYjc5Y2YwMGYxYTJmZTYxMjFhMWY1YzFvMmExNzEyMjgwNzA0MTgycyIsImEwYTBmMDAwMTA5MGY1MGkwYTIwYzgxNDAwMDAwMDFqNWExYTA1MXVmZjZhMGEyYWZmYTA1MDJzIiwiZmZmMGM4MDBmZmI4M2QwcDJkYjgzYTFvMWY2YjM2MnMiLCJmZmZmZmYwMGU4ZjNmODE4Y2FjN2JmMnMiLCIxZjVmZTAwMGZmNGZiMDFlZmZiODNkMnMiLCJjMDcwZjUwMDhhODQxMDBzMDAwMDAwMWMwMDAwMDAxaDFmNWNmMDF3OGY4ZmY1MmRmMGIwYzAycyIsImZmNGZiMDAwZjlhOWQyMGs4ZmE2ZmYxZTFmNWZlMDJzIl0sIm0iOiIwMTIzNDU2Nzg5YWJjZGVmIiwicCI6WyJtYWMiLDEsMTAwLDAsNiwwLDE5LDg4LDAsLTQsMV19",
+  "opens": {
+   "view": "mac",
+   "mark": true,
+   "wall": {
+    "phone": {
+     "scale": 100,
+     "x": 0,
+     "y": 6,
+     "rotate": false,
+     "clock": 19
+    },
+    "mac": {
+     "scale": 88,
+     "x": 0,
+     "y": -4,
+     "rotate": true
+    }
+   },
+   "shape": {
+    "kind": "circles",
+    "fill": "down",
+    "ground": "#f2efe9",
+    "count": 4,
+    "vary": "saved",
+    "shift": 41,
+    "rows": 4,
+    "stagger": 0,
+    "gap": 1.5,
+    "round": 100,
+    "margin": 9,
+    "rseed": 17151,
+    "blend": "normal",
+    "seam": "wrap",
+    "corner": "round",
+    "aspect": "square",
+    "saved": [
+     [
+      {
+       "c": "#2db83a",
+       "p": 0
+      },
+      {
+       "c": "#1f6b36",
+       "p": 45
+      },
+      {
+       "c": "#1e1e1c",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#000000",
+       "p": 0
+      },
+      {
+       "c": "#5a1408",
+       "p": 22
+      },
+      {
+       "c": "#d83a0a",
+       "p": 50
+      },
+      {
+       "c": "#ff8a0a",
+       "p": 75
+      },
+      {
+       "c": "#f0a0b0",
+       "p": 90
+      },
+      {
+       "c": "#c8a0f0",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#1e1e1c",
+       "p": 0
+      },
+      {
+       "c": "#1f5fe0",
+       "p": 40
+      },
+      {
+       "c": "#8fa6ff",
+       "p": 70
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#1f5fe0",
+       "p": 0
+      },
+      {
+       "c": "#8fa6ff",
+       "p": 25
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 60
+      },
+      {
+       "c": "#f53b36",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#9080f5",
+       "p": 0
+      },
+      {
+       "c": "#5030e0",
+       "p": 22
+      },
+      {
+       "c": "#000000",
+       "p": 48
+      },
+      {
+       "c": "#000000",
+       "p": 58
+      },
+      {
+       "c": "#a010c8",
+       "p": 80
+      },
+      {
+       "c": "#f0a8e8",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#fff0c8",
+       "p": 0
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 30
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 60
+      },
+      {
+       "c": "#f53b36",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#f9a9d2",
+       "p": 0
+      },
+      {
+       "c": "#fff0c8",
+       "p": 20
+      },
+      {
+       "c": "#ffb83d",
+       "p": 45
+      },
+      {
+       "c": "#f53b36",
+       "p": 75
+      },
+      {
+       "c": "#2a0a14",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#0a0f14",
+       "p": 0
+      },
+      {
+       "c": "#3a4a6a",
+       "p": 25
+      },
+      {
+       "c": "#6a8ab8",
+       "p": 45
+      },
+      {
+       "c": "#f0a060",
+       "p": 68
+      },
+      {
+       "c": "#f08a40",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#f0d80a",
+       "p": 0
+      },
+      {
+       "c": "#ff7a0a",
+       "p": 20
+      },
+      {
+       "c": "#5a1005",
+       "p": 36
+      },
+      {
+       "c": "#000000",
+       "p": 44
+      },
+      {
+       "c": "#000000",
+       "p": 52
+      },
+      {
+       "c": "#2a14d8",
+       "p": 65
+      },
+      {
+       "c": "#2a50f0",
+       "p": 80
+      },
+      {
+       "c": "#8eb0f5",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#f6b8e0",
+       "p": 0
+      },
+      {
+       "c": "#b79cf0",
+       "p": 15
+      },
+      {
+       "c": "#1a2fe6",
+       "p": 38
+      },
+      {
+       "c": "#1a1f5c",
+       "p": 60
+      },
+      {
+       "c": "#2a1712",
+       "p": 80
+      },
+      {
+       "c": "#070418",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#a0a0f0",
+       "p": 0
+      },
+      {
+       "c": "#1090f5",
+       "p": 18
+      },
+      {
+       "c": "#0a20c8",
+       "p": 40
+      },
+      {
+       "c": "#000000",
+       "p": 55
+      },
+      {
+       "c": "#5a1a05",
+       "p": 66
+      },
+      {
+       "c": "#ff6a0a",
+       "p": 82
+      },
+      {
+       "c": "#ffa050",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#fff0c8",
+       "p": 0
+      },
+      {
+       "c": "#ffb83d",
+       "p": 25
+      },
+      {
+       "c": "#2db83a",
+       "p": 60
+      },
+      {
+       "c": "#1f6b36",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#ffffff",
+       "p": 0
+      },
+      {
+       "c": "#e8f3f8",
+       "p": 44
+      },
+      {
+       "c": "#cac7bf",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#1f5fe0",
+       "p": 0
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 50
+      },
+      {
+       "c": "#ffb83d",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#c070f5",
+       "p": 0
+      },
+      {
+       "c": "#8a8410",
+       "p": 28
+      },
+      {
+       "c": "#000000",
+       "p": 48
+      },
+      {
+       "c": "#000000",
+       "p": 53
+      },
+      {
+       "c": "#1f5cf0",
+       "p": 68
+      },
+      {
+       "c": "#8f8ff5",
+       "p": 85
+      },
+      {
+       "c": "#f0b0c0",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#ff4fb0",
+       "p": 0
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 20
+      },
+      {
+       "c": "#8fa6ff",
+       "p": 50
+      },
+      {
+       "c": "#1f5fe0",
+       "p": 100
+      }
+     ]
+    ]
+   },
+   "tex": {
+    "scatter": 27,
+    "grain": 0.36,
+    "fine": 0.85,
+    "tint": 0.07,
+    "seed": 116,
+    "space": "srgb",
+    "fade": 0,
+    "screen": "none",
+    "ssize": 3,
+    "sstr": 0.45,
+    "scolor": "#ffffff",
+    "sblend": "normal",
+    "sangle": 45
+   },
+   "gradient": [
+    {
+     "c": "#2db83a",
+     "p": 0
+    },
+    {
+     "c": "#1f6b36",
+     "p": 45
+    },
+    {
+     "c": "#1e1e1c",
+     "p": 100
+    }
+   ],
+   "name": "Adirondack Pine"
+  }
+ },
+ {
+  "name": "dots-screen",
+  "hash": "v1-eyJzIjpbInBpbGxzIiwiYWNyb3NzIiwiI2YyZWZlOSIsNSwib25lIiw3NywwLC0xMCwxMDAsMTIsODk0LCJtdWx0aXBseSIsIndyYXAiLCJyb3VuZCIsMywic3F1YXJlIl0sInQiOlswLDAuMDYsMC44NSwwLDQwOCwic3JnYiIsMCwiZG90cyIsMywwLjQ1LCIjZmZmZmZmIiwibm9ybWFsIiw0NV0sImciOlsiZjlhOWQyMDBmZmYwYzgwa2ZmYjgzZDE5ZjUzYjM2MjMyYTBhMTQycyJdLCJtIjoiMCIsInAiOlsibGFiIiwxLDEwMCwwLDYsMCwxOSw4OCwwLC00LDBdfQ",
+  "opens": {
+   "view": "lab",
+   "mark": true,
+   "wall": {
+    "phone": {
+     "scale": 100,
+     "x": 0,
+     "y": 6,
+     "rotate": false,
+     "clock": 19
+    },
+    "mac": {
+     "scale": 88,
+     "x": 0,
+     "y": -4,
+     "rotate": false
+    }
+   },
+   "shape": {
+    "kind": "pills",
+    "fill": "across",
+    "ground": "#f2efe9",
+    "count": 5,
+    "vary": "one",
+    "shift": 77,
+    "rows": 3,
+    "stagger": 0,
+    "gap": -10,
+    "round": 100,
+    "margin": 12,
+    "rseed": 894,
+    "blend": "multiply",
+    "seam": "wrap",
+    "corner": "round",
+    "aspect": "square"
+   },
+   "tex": {
+    "scatter": 0,
+    "grain": 0.06,
+    "fine": 0.85,
+    "tint": 0,
+    "seed": 408,
+    "space": "srgb",
+    "fade": 0,
+    "screen": "dots",
+    "ssize": 3,
+    "sstr": 0.45,
+    "scolor": "#ffffff",
+    "sblend": "normal",
+    "sangle": 45
+   },
+   "gradient": [
+    {
+     "c": "#f9a9d2",
+     "p": 0
+    },
+    {
+     "c": "#fff0c8",
+     "p": 20
+    },
+    {
+     "c": "#ffb83d",
+     "p": 45
+    },
+    {
+     "c": "#f53b36",
+     "p": 75
+    },
+    {
+     "c": "#2a0a14",
+     "p": 100
+    }
+   ],
+   "name": "Chautauqua Sunset"
+  }
+ },
+ {
+  "name": "fine-lines",
+  "hash": "v1-eyJzIjpbImNvbHVtbnMiLCJkb3duIiwiI2Q5ZDRjZiIsMywib25lIiwyNywwLDEuNSwxMDAsMTMsMzI5NjksIm5vcm1hbCIsIndyYXAiLCJyb3VuZCIsNCwic3F1YXJlIl0sInQiOlswLDAuMDUsMC44NSwwLDI4OSwic3JnYiIsMCwibGluZXMiLDQsMC4yMiwiI2ZmZmZmZiIsIm5vcm1hbCIsMF0sImciOlsiZjUzYjM2MDBmZjRmYjAwejhmYTZmZjF5ZmZmMGM4MnMiXSwibSI6IjAiLCJwIjpbImxhYiIsMSwxMDAsMCw2LDAsMTksODgsMCwtNCwwXX0",
+  "opens": {
+   "view": "lab",
+   "mark": true,
+   "wall": {
+    "phone": {
+     "scale": 100,
+     "x": 0,
+     "y": 6,
+     "rotate": false,
+     "clock": 19
+    },
+    "mac": {
+     "scale": 88,
+     "x": 0,
+     "y": -4,
+     "rotate": false
+    }
+   },
+   "shape": {
+    "kind": "columns",
+    "fill": "down",
+    "ground": "#d9d4cf",
+    "count": 3,
+    "vary": "one",
+    "shift": 27,
+    "rows": 4,
+    "stagger": 0,
+    "gap": 1.5,
+    "round": 100,
+    "margin": 13,
+    "rseed": 32969,
+    "blend": "normal",
+    "seam": "wrap",
+    "corner": "round",
+    "aspect": "square"
+   },
+   "tex": {
+    "scatter": 0,
+    "grain": 0.05,
+    "fine": 0.85,
+    "tint": 0,
+    "seed": 289,
+    "space": "srgb",
+    "fade": 0,
+    "screen": "lines",
+    "ssize": 4,
+    "sstr": 0.22,
+    "scolor": "#ffffff",
+    "sblend": "normal",
+    "sangle": 0
+   },
+   "gradient": [
+    {
+     "c": "#f53b36",
+     "p": 0
+    },
+    {
+     "c": "#ff4fb0",
+     "p": 35
+    },
+    {
+     "c": "#8fa6ff",
+     "p": 70
+    },
+    {
+     "c": "#fff0c8",
+     "p": 100
+    }
+   ],
+   "name": "Roosevelt Island Tram"
+  }
+ },
+ {
+  "name": "stipple",
+  "hash": "v1-eyJzIjpbImNvbHVtbnMiLCJkb3duIiwiIzFhMWExYSIsNywicmFuZCIsNjIsMCwxLjUsMTAwLDExLDQ3NjAsIm5vcm1hbCIsIndyYXAiLCJyb3VuZCIsMywic3F1YXJlIl0sInQiOlswLDAuNSwxLjEsMCw4MjcsInNyZ2IiLDU1LCJub25lIiwzLDAuNDUsIiNmZmZmZmYiLCJub3JtYWwiLDQ1XSwiZyI6WyJmZmYwYzgwMGZmYjgzZDBwMmRiODNhMW8xZjZiMzYycyIsIjJkYjgzYTAwMWY2YjM2MTkxZTFlMWMycyIsImZmNGEwYTAwZjA4YTI4MG1kOGE4MzAxMjFmNTBmNTFvMGEwYTUwMmQwNTAzMGYycyIsIjhmYTZmZjAwMWY1ZmUwMTQyYTBhMTQxcWY1M2IzNjI4ZmY3YTJlMnMiLCJkOGQwZTgwMGYwNTBmNTBwZjA2MDdhMWVmMDVhMGExdGY4YzhhMDJpZjVkMGI4MnMiLCJmNTNiMzYwMGZmNGZiMDB6OGZhNmZmMXlmZmYwYzgycyIsImZmYjgzZDAwZmY3YTJlMHVmNTNiMzYxajJhMGExNDJzIl0sIm0iOiIwMTIzNDU2IiwicCI6WyJsYWIiLDEsMTAwLDAsNiwwLDE5LDg4LDAsLTQsMF19",
+  "opens": {
+   "view": "lab",
+   "mark": true,
+   "wall": {
+    "phone": {
+     "scale": 100,
+     "x": 0,
+     "y": 6,
+     "rotate": false,
+     "clock": 19
+    },
+    "mac": {
+     "scale": 88,
+     "x": 0,
+     "y": -4,
+     "rotate": false
+    }
+   },
+   "shape": {
+    "kind": "columns",
+    "fill": "down",
+    "ground": "#1a1a1a",
+    "count": 7,
+    "vary": "saved",
+    "shift": 62,
+    "rows": 3,
+    "stagger": 0,
+    "gap": 1.5,
+    "round": 100,
+    "margin": 11,
+    "rseed": 4760,
+    "blend": "normal",
+    "seam": "wrap",
+    "corner": "round",
+    "aspect": "square",
+    "saved": [
+     [
+      {
+       "c": "#fff0c8",
+       "p": 0
+      },
+      {
+       "c": "#ffb83d",
+       "p": 25
+      },
+      {
+       "c": "#2db83a",
+       "p": 60
+      },
+      {
+       "c": "#1f6b36",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#2db83a",
+       "p": 0
+      },
+      {
+       "c": "#1f6b36",
+       "p": 45
+      },
+      {
+       "c": "#1e1e1c",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#ff4a0a",
+       "p": 0
+      },
+      {
+       "c": "#f08a28",
+       "p": 22
+      },
+      {
+       "c": "#d8a830",
+       "p": 38
+      },
+      {
+       "c": "#1f50f5",
+       "p": 60
+      },
+      {
+       "c": "#0a0a50",
+       "p": 85
+      },
+      {
+       "c": "#05030f",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#8fa6ff",
+       "p": 0
+      },
+      {
+       "c": "#1f5fe0",
+       "p": 40
+      },
+      {
+       "c": "#2a0a14",
+       "p": 62
+      },
+      {
+       "c": "#f53b36",
+       "p": 80
+      },
+      {
+       "c": "#ff7a2e",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#d8d0e8",
+       "p": 0
+      },
+      {
+       "c": "#f050f5",
+       "p": 25
+      },
+      {
+       "c": "#f0607a",
+       "p": 50
+      },
+      {
+       "c": "#f05a0a",
+       "p": 65
+      },
+      {
+       "c": "#f8c8a0",
+       "p": 90
+      },
+      {
+       "c": "#f5d0b8",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#f53b36",
+       "p": 0
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 35
+      },
+      {
+       "c": "#8fa6ff",
+       "p": 70
+      },
+      {
+       "c": "#fff0c8",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#ffb83d",
+       "p": 0
+      },
+      {
+       "c": "#ff7a2e",
+       "p": 30
+      },
+      {
+       "c": "#f53b36",
+       "p": 55
+      },
+      {
+       "c": "#2a0a14",
+       "p": 100
+      }
+     ]
+    ]
+   },
+   "tex": {
+    "scatter": 0,
+    "grain": 0.5,
+    "fine": 1.1,
+    "tint": 0,
+    "seed": 827,
+    "space": "srgb",
+    "fade": 55,
+    "screen": "none",
+    "ssize": 3,
+    "sstr": 0.45,
+    "scolor": "#ffffff",
+    "sblend": "normal",
+    "sangle": 45
+   },
+   "gradient": [
+    {
+     "c": "#fff0c8",
+     "p": 0
+    },
+    {
+     "c": "#ffb83d",
+     "p": 25
+    },
+    {
+     "c": "#2db83a",
+     "p": 60
+    },
+    {
+     "c": "#1f6b36",
+     "p": 100
+    }
+   ],
+   "name": "North Fork Sweet Corn"
+  }
+ },
+ {
+  "name": "conic-oklch",
+  "hash": "v1-eyJzIjpbImNvbHVtbnMiLCJjb25pYyIsIiNkOGM0YmIiLDMsInJhbmQiLDg4LDAsMywxMDAsMTMsNjUwOSwibm9ybWFsIiwibWlycm9yIiwicm91bmQiLDUsInNxdWFyZSJdLCJ0IjpbNTUsMC40MywwLjg1LDAuMTcsNzAsIm9rbGNoIiwwLCJub25lIiwzLDAuNDUsIiNmZmZmZmYiLCJub3JtYWwiLDQ1XSwiZyI6WyJhMGEwZjAwMDEwOTBmNTBpMGEyMGM4MTQwMDAwMDAxajVhMWEwNTF1ZmY2YTBhMmFmZmEwNTAycyIsIjhmYTZmZjAwMWY1ZmUwMTQyYTBhMTQxcWY1M2IzNjI4ZmY3YTJlMnMiLCIxZjZiMzYwMDJhMGExNDB1ZjUzYjM2MW9mZmI4M2QycyJdLCJtIjoiMDEyIiwicCI6WyJsYWIiLDEsMTAwLDAsNiwwLDE5LDg4LDAsLTQsMF19",
+  "opens": {
+   "view": "lab",
+   "mark": true,
+   "wall": {
+    "phone": {
+     "scale": 100,
+     "x": 0,
+     "y": 6,
+     "rotate": false,
+     "clock": 19
+    },
+    "mac": {
+     "scale": 88,
+     "x": 0,
+     "y": -4,
+     "rotate": false
+    }
+   },
+   "shape": {
+    "kind": "columns",
+    "fill": "conic",
+    "ground": "#d8c4bb",
+    "count": 3,
+    "vary": "saved",
+    "shift": 88,
+    "rows": 5,
+    "stagger": 0,
+    "gap": 3,
+    "round": 100,
+    "margin": 13,
+    "rseed": 6509,
+    "blend": "normal",
+    "seam": "mirror",
+    "corner": "round",
+    "aspect": "square",
+    "saved": [
+     [
+      {
+       "c": "#a0a0f0",
+       "p": 0
+      },
+      {
+       "c": "#1090f5",
+       "p": 18
+      },
+      {
+       "c": "#0a20c8",
+       "p": 40
+      },
+      {
+       "c": "#000000",
+       "p": 55
+      },
+      {
+       "c": "#5a1a05",
+       "p": 66
+      },
+      {
+       "c": "#ff6a0a",
+       "p": 82
+      },
+      {
+       "c": "#ffa050",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#8fa6ff",
+       "p": 0
+      },
+      {
+       "c": "#1f5fe0",
+       "p": 40
+      },
+      {
+       "c": "#2a0a14",
+       "p": 62
+      },
+      {
+       "c": "#f53b36",
+       "p": 80
+      },
+      {
+       "c": "#ff7a2e",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#1f6b36",
+       "p": 0
+      },
+      {
+       "c": "#2a0a14",
+       "p": 30
+      },
+      {
+       "c": "#f53b36",
+       "p": 60
+      },
+      {
+       "c": "#ffb83d",
+       "p": 100
+      }
+     ]
+    ]
+   },
+   "tex": {
+    "scatter": 55,
+    "grain": 0.43,
+    "fine": 0.85,
+    "tint": 0.17,
+    "seed": 70,
+    "space": "oklch",
+    "fade": 0,
+    "screen": "none",
+    "ssize": 3,
+    "sstr": 0.45,
+    "scolor": "#ffffff",
+    "sblend": "normal",
+    "sangle": 45
+   },
+   "gradient": [
+    {
+     "c": "#a0a0f0",
+     "p": 0
+    },
+    {
+     "c": "#1090f5",
+     "p": 18
+    },
+    {
+     "c": "#0a20c8",
+     "p": 40
+    },
+    {
+     "c": "#000000",
+     "p": 55
+    },
+    {
+     "c": "#5a1a05",
+     "p": 66
+    },
+    {
+     "c": "#ff6a0a",
+     "p": 82
+    },
+    {
+     "c": "#ffa050",
+     "p": 100
+    }
+   ],
+   "name": "Lincoln Tunnel"
+  }
+ },
+ {
+  "name": "rings-radial",
+  "hash": "v1-eyJzIjpbInJpbmdzIiwicmFkaWFsIiwiI2MyYzhjOCIsNCwicmFuZCIsNTEsMCwtMTAsMTAwLDEwLDUxODg4LCJtdWx0aXBseSIsIndyYXAiLCJyb3VuZCIsNSwic3F1YXJlIl0sInQiOlszNCwwLjMsMC44NSwwLjE1LDMxNSwic3JnYiIsMCwibm9uZSIsMywwLjQ1LCIjZmZmZmZmIiwibm9ybWFsIiw0NV0sImciOlsiOGZhNmZmMDAxZjVmZTAxNDJhMGExNDFxZjUzYjM2MjhmZjdhMmUycyIsIjFmNmIzNjAwMmRiODNhMTRmZmI4M2QyOGZmZjBjODJzIiwiZmY0ZmIwMDBmOWE5ZDIwazhmYTZmZjFlMWY1ZmUwMnMiLCIyYTBhMTQwMDJhMGExNDB1ZmZmMGM4MTZmZmI4M2Qxb2ZmN2EyZTJzIl0sIm0iOiIwMTIzIiwicCI6WyJsYWIiLDEsMTAwLDAsNiwwLDE5LDg4LDAsLTQsMF19",
+  "opens": {
+   "view": "lab",
+   "mark": true,
+   "wall": {
+    "phone": {
+     "scale": 100,
+     "x": 0,
+     "y": 6,
+     "rotate": false,
+     "clock": 19
+    },
+    "mac": {
+     "scale": 88,
+     "x": 0,
+     "y": -4,
+     "rotate": false
+    }
+   },
+   "shape": {
+    "kind": "rings",
+    "fill": "radial",
+    "ground": "#c2c8c8",
+    "count": 4,
+    "vary": "saved",
+    "shift": 51,
+    "rows": 5,
+    "stagger": 0,
+    "gap": -10,
+    "round": 100,
+    "margin": 10,
+    "rseed": 51888,
+    "blend": "multiply",
+    "seam": "wrap",
+    "corner": "round",
+    "aspect": "square",
+    "saved": [
+     [
+      {
+       "c": "#8fa6ff",
+       "p": 0
+      },
+      {
+       "c": "#1f5fe0",
+       "p": 40
+      },
+      {
+       "c": "#2a0a14",
+       "p": 62
+      },
+      {
+       "c": "#f53b36",
+       "p": 80
+      },
+      {
+       "c": "#ff7a2e",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#1f6b36",
+       "p": 0
+      },
+      {
+       "c": "#2db83a",
+       "p": 40
+      },
+      {
+       "c": "#ffb83d",
+       "p": 80
+      },
+      {
+       "c": "#fff0c8",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#ff4fb0",
+       "p": 0
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 20
+      },
+      {
+       "c": "#8fa6ff",
+       "p": 50
+      },
+      {
+       "c": "#1f5fe0",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#2a0a14",
+       "p": 0
+      },
+      {
+       "c": "#2a0a14",
+       "p": 30
+      },
+      {
+       "c": "#fff0c8",
+       "p": 42
+      },
+      {
+       "c": "#ffb83d",
+       "p": 60
+      },
+      {
+       "c": "#ff7a2e",
+       "p": 100
+      }
+     ]
+    ]
+   },
+   "tex": {
+    "scatter": 34,
+    "grain": 0.3,
+    "fine": 0.85,
+    "tint": 0.15,
+    "seed": 315,
+    "space": "srgb",
+    "fade": 0,
+    "screen": "none",
+    "ssize": 3,
+    "sstr": 0.45,
+    "scolor": "#ffffff",
+    "sblend": "normal",
+    "sangle": 45
+   },
+   "gradient": [
+    {
+     "c": "#8fa6ff",
+     "p": 0
+    },
+    {
+     "c": "#1f5fe0",
+     "p": 40
+    },
+    {
+     "c": "#2a0a14",
+     "p": 62
+    },
+    {
+     "c": "#f53b36",
+     "p": 80
+    },
+    {
+     "c": "#ff7a2e",
+     "p": 100
+    }
+   ],
+   "name": "Shea Stadium"
+  }
+ },
+ {
+  "name": "circles-next",
+  "hash": "v1-eyJzIjpbImNpcmNsZXMiLCJkb3duIiwiIzFhMWExYSIsNywibmV4dCIsMjUsMjMsMywxMDAsMTEsODg4MTEsIm5vcm1hbCIsIndyYXAiLCJyb3VuZCIsMywic3F1YXJlIl0sInQiOlswLDAuMDUsMC44NSwwLDg3MCwic3JnYiIsMCwibGluZXMiLDUsMC4xMywiI2ZmZmZmZiIsIm5vcm1hbCIsMF0sImciOlsiZjlhOWQyMDBmZmYwYzgwa2ZmYjgzZDE5ZjUzYjM2MjMyYTBhMTQycyIsIjBhMGYxNDAwM2E0YTZhMHA2YThhYjgxOWYwYTA2MDF3ZjA4YTQwMnMiLCJmZmI4M2QwMGZmN2EyZTB1ZjUzYjM2MWoyYTBhMTQycyIsImY1YTBmMDAwZjVhMGM4MHVmNTlhODAxZWZmOGMxNDF0ZjBjODE0MnMiLCJmNTNiMzYwMGZmN2EyZTB6ZmZiODNkMXRmZmYwYzgycyIsIjJhMGExNDAwMmEwYTE0MHVmZmYwYzgxNmZmYjgzZDFvZmY3YTJlMnMiLCIxZjZiMzYwMDJhMGExNDB1ZjUzYjM2MW9mZmI4M2QycyIsImUwYjBkMDAwZjA3ODUwMG1lOGIwMzAxZWM4Yjg1MDF3MjhiOGU4MnMiLCIwYTFhMGEwMDdhNGEwYTBwYTA2YTBhMTY4MGMwNzAxcTcwYjhmMDI4YzhhOGYwMnMiLCIxZjZiMzYwMDJkYjgzYTE0ZmZiODNkMjhmZmYwYzgycyIsImZmZjBjODAwZmZiODNkMHAyZGI4M2ExbzFmNmIzNjJzIiwiMmEwYTE0MDAxZjZiMzYwejJkYjgzYTFvZmZmMGM4MmRmOWE5ZDIycyIsIjAwMDAwMDAwMGExNDUwMGswZjVhNTAxOTBmOGEyODFxOGE4YTI4MmFmMDgwNjAycyIsImIwYjhmNTAwOTBjMGYwMGk2MGUwYTAxMjMwZjAxMDFkYjBlMDYwMXFkOGMwOTAyMGYwYjBjMDJkZTBiOGY1MnMiLCIyZGI4M2EwMDFmNmIzNjE5MWUxZTFjMnMiLCIxZjk2ZDgwMDRhNWE2MDBwM2ExYTA1MW82YTVhNjgyZDdhNzg5MDJzIiwiZTlhNmM0MDAzZmFlOWEwbTFkODZiODFjM2IyZjdhMjAyYTFhMWEycyIsIjAwMDAwODAwMGEwYTYwMGkxNDI4ZDgwejJhNzBlODFqM2FjMGU4MjNiMGU4ZDAycyIsIjBmM2E4MDAwMWY1ZWM4MHUzZjhhYzgxajdmOWFiODIzZjA4YTZhMnMiLCIwMDAwMDUwMDBhMDU0MDE0MGYyYTVhMjMyYTRhNmEycyIsIjFlMWUxYzAwMWY1ZmUwMTQ4ZmE2ZmYxeWY5YTlkMjJzIl0sIm0iOiIwMTIzNDU2Nzg5YWJjZGVmZ2hpamsiLCJwIjpbImxhYiIsMSwxMDAsMCw2LDAsMTksODgsMCwtNCwwXX0",
+  "opens": {
+   "view": "lab",
+   "mark": true,
+   "wall": {
+    "phone": {
+     "scale": 100,
+     "x": 0,
+     "y": 6,
+     "rotate": false,
+     "clock": 19
+    },
+    "mac": {
+     "scale": 88,
+     "x": 0,
+     "y": -4,
+     "rotate": false
+    }
+   },
+   "shape": {
+    "kind": "circles",
+    "fill": "down",
+    "ground": "#1a1a1a",
+    "count": 7,
+    "vary": "saved",
+    "shift": 25,
+    "rows": 3,
+    "stagger": 23,
+    "gap": 3,
+    "round": 100,
+    "margin": 11,
+    "rseed": 88811,
+    "blend": "normal",
+    "seam": "wrap",
+    "corner": "round",
+    "aspect": "square",
+    "saved": [
+     [
+      {
+       "c": "#f9a9d2",
+       "p": 0
+      },
+      {
+       "c": "#fff0c8",
+       "p": 20
+      },
+      {
+       "c": "#ffb83d",
+       "p": 45
+      },
+      {
+       "c": "#f53b36",
+       "p": 75
+      },
+      {
+       "c": "#2a0a14",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#0a0f14",
+       "p": 0
+      },
+      {
+       "c": "#3a4a6a",
+       "p": 25
+      },
+      {
+       "c": "#6a8ab8",
+       "p": 45
+      },
+      {
+       "c": "#f0a060",
+       "p": 68
+      },
+      {
+       "c": "#f08a40",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#ffb83d",
+       "p": 0
+      },
+      {
+       "c": "#ff7a2e",
+       "p": 30
+      },
+      {
+       "c": "#f53b36",
+       "p": 55
+      },
+      {
+       "c": "#2a0a14",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#f5a0f0",
+       "p": 0
+      },
+      {
+       "c": "#f5a0c8",
+       "p": 30
+      },
+      {
+       "c": "#f59a80",
+       "p": 50
+      },
+      {
+       "c": "#ff8c14",
+       "p": 65
+      },
+      {
+       "c": "#f0c814",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#f53b36",
+       "p": 0
+      },
+      {
+       "c": "#ff7a2e",
+       "p": 35
+      },
+      {
+       "c": "#ffb83d",
+       "p": 65
+      },
+      {
+       "c": "#fff0c8",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#2a0a14",
+       "p": 0
+      },
+      {
+       "c": "#2a0a14",
+       "p": 30
+      },
+      {
+       "c": "#fff0c8",
+       "p": 42
+      },
+      {
+       "c": "#ffb83d",
+       "p": 60
+      },
+      {
+       "c": "#ff7a2e",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#1f6b36",
+       "p": 0
+      },
+      {
+       "c": "#2a0a14",
+       "p": 30
+      },
+      {
+       "c": "#f53b36",
+       "p": 60
+      },
+      {
+       "c": "#ffb83d",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#e0b0d0",
+       "p": 0
+      },
+      {
+       "c": "#f07850",
+       "p": 22
+      },
+      {
+       "c": "#e8b030",
+       "p": 50
+      },
+      {
+       "c": "#c8b850",
+       "p": 68
+      },
+      {
+       "c": "#28b8e8",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#0a1a0a",
+       "p": 0
+      },
+      {
+       "c": "#7a4a0a",
+       "p": 25
+      },
+      {
+       "c": "#a06a0a",
+       "p": 42
+      },
+      {
+       "c": "#80c070",
+       "p": 62
+      },
+      {
+       "c": "#70b8f0",
+       "p": 80
+      },
+      {
+       "c": "#c8a8f0",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#1f6b36",
+       "p": 0
+      },
+      {
+       "c": "#2db83a",
+       "p": 40
+      },
+      {
+       "c": "#ffb83d",
+       "p": 80
+      },
+      {
+       "c": "#fff0c8",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#fff0c8",
+       "p": 0
+      },
+      {
+       "c": "#ffb83d",
+       "p": 25
+      },
+      {
+       "c": "#2db83a",
+       "p": 60
+      },
+      {
+       "c": "#1f6b36",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#2a0a14",
+       "p": 0
+      },
+      {
+       "c": "#1f6b36",
+       "p": 35
+      },
+      {
+       "c": "#2db83a",
+       "p": 60
+      },
+      {
+       "c": "#fff0c8",
+       "p": 85
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#000000",
+       "p": 0
+      },
+      {
+       "c": "#0a1450",
+       "p": 20
+      },
+      {
+       "c": "#0f5a50",
+       "p": 45
+      },
+      {
+       "c": "#0f8a28",
+       "p": 62
+      },
+      {
+       "c": "#8a8a28",
+       "p": 82
+      },
+      {
+       "c": "#f08060",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#b0b8f5",
+       "p": 0
+      },
+      {
+       "c": "#90c0f0",
+       "p": 18
+      },
+      {
+       "c": "#60e0a0",
+       "p": 38
+      },
+      {
+       "c": "#30f010",
+       "p": 49
+      },
+      {
+       "c": "#b0e060",
+       "p": 62
+      },
+      {
+       "c": "#d8c090",
+       "p": 72
+      },
+      {
+       "c": "#f0b0c0",
+       "p": 85
+      },
+      {
+       "c": "#e0b8f5",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#2db83a",
+       "p": 0
+      },
+      {
+       "c": "#1f6b36",
+       "p": 45
+      },
+      {
+       "c": "#1e1e1c",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#1f96d8",
+       "p": 0
+      },
+      {
+       "c": "#4a5a60",
+       "p": 25
+      },
+      {
+       "c": "#3a1a05",
+       "p": 60
+      },
+      {
+       "c": "#6a5a68",
+       "p": 85
+      },
+      {
+       "c": "#7a7890",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#e9a6c4",
+       "p": 0
+      },
+      {
+       "c": "#3fae9a",
+       "p": 22
+      },
+      {
+       "c": "#1d86b8",
+       "p": 48
+      },
+      {
+       "c": "#3b2f7a",
+       "p": 72
+      },
+      {
+       "c": "#2a1a1a",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#000008",
+       "p": 0
+      },
+      {
+       "c": "#0a0a60",
+       "p": 18
+      },
+      {
+       "c": "#1428d8",
+       "p": 35
+      },
+      {
+       "c": "#2a70e8",
+       "p": 55
+      },
+      {
+       "c": "#3ac0e8",
+       "p": 75
+      },
+      {
+       "c": "#b0e8d0",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#0f3a80",
+       "p": 0
+      },
+      {
+       "c": "#1f5ec8",
+       "p": 30
+      },
+      {
+       "c": "#3f8ac8",
+       "p": 55
+      },
+      {
+       "c": "#7f9ab8",
+       "p": 75
+      },
+      {
+       "c": "#f08a6a",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#000005",
+       "p": 0
+      },
+      {
+       "c": "#0a0540",
+       "p": 40
+      },
+      {
+       "c": "#0f2a5a",
+       "p": 75
+      },
+      {
+       "c": "#2a4a6a",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#1e1e1c",
+       "p": 0
+      },
+      {
+       "c": "#1f5fe0",
+       "p": 40
+      },
+      {
+       "c": "#8fa6ff",
+       "p": 70
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 100
+      }
+     ]
+    ]
+   },
+   "tex": {
+    "scatter": 0,
+    "grain": 0.05,
+    "fine": 0.85,
+    "tint": 0,
+    "seed": 870,
+    "space": "srgb",
+    "fade": 0,
+    "screen": "lines",
+    "ssize": 5,
+    "sstr": 0.13,
+    "scolor": "#ffffff",
+    "sblend": "normal",
+    "sangle": 0
+   },
+   "gradient": [
+    {
+     "c": "#f9a9d2",
+     "p": 0
+    },
+    {
+     "c": "#fff0c8",
+     "p": 20
+    },
+    {
+     "c": "#ffb83d",
+     "p": 45
+    },
+    {
+     "c": "#f53b36",
+     "p": 75
+    },
+    {
+     "c": "#2a0a14",
+     "p": 100
+    }
+   ],
+   "name": "Chautauqua Sunset"
+  }
+ },
+ {
+  "name": "no-mark",
+  "hash": "v1-eyJzIjpbInBpbGxzIiwiYWNyb3NzIiwiI2Q5ZDRjZiIsNSwicmFuZCIsMjAsMCwzLDEwMCwxMSw2NDkwMCwibm9ybWFsIiwid3JhcCIsInJvdW5kIiw0LCJzcXVhcmUiXSwidCI6WzAsMC4wNSwwLjg1LDAsODMxLCJzcmdiIiwwLCJsaW5lcyIsMy41LDAuMjMsIiNmZmZmZmYiLCJub3JtYWwiLDBdLCJnIjpbIjFmNWZlMDAwMmEwYTE0MHpmZjRmYjAxamY5YTlkMjIzZmZmMGM4MnMiLCIyYTBhMTQwMDFmNmIzNjB6MmRiODNhMW9mZmYwYzgyZGY5YTlkMjJzIiwiZjZiOGUwMDBiNzljZjAwZjFhMmZlNjEyMWExZjVjMW8yYTE3MTIyODA3MDQxODJzIiwiOGVjNWVlMDBlNmEwYzAwYWZmN2EwYTB1ZmY0YTBhMXRjODE0MGEycyIsImZmYjgzZDAwZmY3YTJlMHVmNTNiMzYxajJhMGExNDJzIl0sIm0iOiIwMTIzNCIsInAiOlsibGFiIiwwLDEwMCwwLDYsMCwxOSw4OCwwLC00LDBdfQ",
+  "opens": {
+   "view": "lab",
+   "mark": false,
+   "wall": {
+    "phone": {
+     "scale": 100,
+     "x": 0,
+     "y": 6,
+     "rotate": false,
+     "clock": 19
+    },
+    "mac": {
+     "scale": 88,
+     "x": 0,
+     "y": -4,
+     "rotate": false
+    }
+   },
+   "shape": {
+    "kind": "pills",
+    "fill": "across",
+    "ground": "#d9d4cf",
+    "count": 5,
+    "vary": "saved",
+    "shift": 20,
+    "rows": 4,
+    "stagger": 0,
+    "gap": 3,
+    "round": 100,
+    "margin": 11,
+    "rseed": 64900,
+    "blend": "normal",
+    "seam": "wrap",
+    "corner": "round",
+    "aspect": "square",
+    "saved": [
+     [
+      {
+       "c": "#1f5fe0",
+       "p": 0
+      },
+      {
+       "c": "#2a0a14",
+       "p": 35
+      },
+      {
+       "c": "#ff4fb0",
+       "p": 55
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 75
+      },
+      {
+       "c": "#fff0c8",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#2a0a14",
+       "p": 0
+      },
+      {
+       "c": "#1f6b36",
+       "p": 35
+      },
+      {
+       "c": "#2db83a",
+       "p": 60
+      },
+      {
+       "c": "#fff0c8",
+       "p": 85
+      },
+      {
+       "c": "#f9a9d2",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#f6b8e0",
+       "p": 0
+      },
+      {
+       "c": "#b79cf0",
+       "p": 15
+      },
+      {
+       "c": "#1a2fe6",
+       "p": 38
+      },
+      {
+       "c": "#1a1f5c",
+       "p": 60
+      },
+      {
+       "c": "#2a1712",
+       "p": 80
+      },
+      {
+       "c": "#070418",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#8ec5ee",
+       "p": 0
+      },
+      {
+       "c": "#e6a0c0",
+       "p": 10
+      },
+      {
+       "c": "#ff7a0a",
+       "p": 30
+      },
+      {
+       "c": "#ff4a0a",
+       "p": 65
+      },
+      {
+       "c": "#c8140a",
+       "p": 100
+      }
+     ],
+     [
+      {
+       "c": "#ffb83d",
+       "p": 0
+      },
+      {
+       "c": "#ff7a2e",
+       "p": 30
+      },
+      {
+       "c": "#f53b36",
+       "p": 55
+      },
+      {
+       "c": "#2a0a14",
+       "p": 100
+      }
+     ]
+    ]
+   },
+   "tex": {
+    "scatter": 0,
+    "grain": 0.05,
+    "fine": 0.85,
+    "tint": 0,
+    "seed": 831,
+    "space": "srgb",
+    "fade": 0,
+    "screen": "lines",
+    "ssize": 3.5,
+    "sstr": 0.23,
+    "scolor": "#ffffff",
+    "sblend": "normal",
+    "sangle": 0
+   },
+   "gradient": [
+    {
+     "c": "#1f5fe0",
+     "p": 0
+    },
+    {
+     "c": "#2a0a14",
+     "p": 35
+    },
+    {
+     "c": "#ff4fb0",
+     "p": 55
+    },
+    {
+     "c": "#f9a9d2",
+     "p": 75
+    },
+    {
+     "c": "#fff0c8",
+     "p": 100
+    }
+   ],
+   "name": "Apollo Marquee"
+  }
+ }
+]
