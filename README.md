@@ -4,7 +4,7 @@ Build grainy, banded gradient compositions in the browser, with no image files. 
 
 **Try it:** [plasticmind.com/labs/gradient-lab](https://plasticmind.com/labs/gradient-lab/)
 
-![Gradient Lab, with rounded grainy columns on a black ground next to the controls](preview.webp)
+![Gradient Lab, with rounded grainy columns on a black ground next to the controls](https://raw.githubusercontent.com/plasticmind/gradient-lab/main/preview.webp)
 
 Built by [Plasticmind](https://plasticmind.com/) + [Claude](https://claude.ai/). Part of [Plasticmind Labs](https://plasticmind.com/labs/).
 
@@ -19,22 +19,12 @@ Built by [Plasticmind](https://plasticmind.com/) + [Claude](https://claude.ai/).
 
 Your library and settings stay in your browser's local storage. Nothing is sent anywhere.
 
-## Run it locally
-
-The lab is `index.html`, which imports its drawing code from `src/` as JavaScript modules, with its fonts in `fonts/`. There's no build step. Serve the folder with any static server, then open the page:
-
-```bash
-python3 -m http.server 8000
-```
-
-Open `http://localhost:8000/`. Browsers don't load modules from `file://` pages, so opening `index.html` straight from disk shows the page without the art.
-
 ## Use it in your own code
 
-The gradients, the grain, the shapes, and the Save to link format are a package, `@plasticmind/gradient-lab`. It's plain JavaScript modules with no dependencies and no build step. Until it's on npm, install it from GitHub, at a branch or a tag:
+The gradients, the grain, the shapes, and the Save to link format are a package, `@plasticmind/gradient-lab`. It's plain JavaScript modules with no dependencies and no build step:
 
 ```bash
-npm install github:plasticmind/gradient-lab#main
+npm install @plasticmind/gradient-lab
 ```
 
 ### Draw a saved link
@@ -94,7 +84,19 @@ You can import everything from `@plasticmind/gradient-lab`, or one module from a
 
 `compose()` needs a browser. Everything else also runs in Node.js.
 
+## Run it locally
+
+The lab itself isn't in the npm package. To run it, clone [the repository](https://github.com/plasticmind/gradient-lab). The lab is `index.html`, which imports its drawing code from `src/` as JavaScript modules, with its fonts in `fonts/`. There's no build step. Serve the folder with any static server, then open the page:
+
+```bash
+python3 -m http.server 8000
+```
+
+Open `http://localhost:8000/`. Browsers don't load modules from `file://` pages, so opening `index.html` straight from disk shows the page without the art.
+
 ## Test it
+
+In a clone of the repository, run:
 
 ```bash
 npm ci
@@ -115,7 +117,7 @@ npm run compare -- ../gradient-lab-before . .shots
 
 Tested in Chrome and in WebKit (the engine behind Safari) at desktop and phone widths. Wallpaper export works in both. Safari applies the grain at 1x before it scales the image up, so its wallpapers have slightly softer grain than Chrome's.
 
-## Publish
+## Publish the lab
 
 The lab is served at <https://plasticmind.com/labs/gradient-lab/> by a Cloudflare Worker with static assets. `wrangler.jsonc` sets its route. To publish a change, commit it, then run:
 
@@ -127,5 +129,5 @@ Add `--dry-run` to stage the files in `.deploy/` without publishing. The script 
 
 ## Credits
 
-- Fonts: [Newsreader](https://github.com/productiontype/Newsreader), [Instrument Sans](https://github.com/Instrument/instrument-sans), and [Roboto Mono](https://github.com/googlefonts/robotomono), under the SIL Open Font License. Their licenses are in `fonts/`.
+- Fonts: [Newsreader](https://github.com/productiontype/Newsreader), [Instrument Sans](https://github.com/Instrument/instrument-sans), and [Roboto Mono](https://github.com/googlefonts/robotomono), under the SIL Open Font License. Their licenses are in the repository's [`fonts/` folder](https://github.com/plasticmind/gradient-lab/tree/main/fonts).
 - The PMD mark is from [plas.tc](https://plas.tc/).

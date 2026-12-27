@@ -2,6 +2,14 @@
   "name": "@plasticmind/gradient-lab",
   "version": "0.1.0",
   "description": "Grainy, banded CSS gradient compositions: the gradient library, grain filter, shapes, and Save to link codec behind Gradient Lab.",
+  "keywords": [
+    "gradient",
+    "css",
+    "grain",
+    "svg-filter",
+    "generative-art",
+    "wallpaper"
+  ],
   "license": "MIT",
   "author": "Plasticmind (https://plasticmind.com/)",
   "homepage": "https://plasticmind.com/labs/gradient-lab/",
@@ -9,6 +17,7 @@
     "type": "git",
     "url": "git+https://github.com/plasticmind/gradient-lab.git"
   },
+  "bugs": "https://github.com/plasticmind/gradient-lab/issues",
   "type": "module",
   "sideEffects": false,
   "exports": {
@@ -23,6 +32,9 @@
   "files": [
     "src"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "test": "node --test test/link.test.mjs test/modules.test.mjs",
     "test:browser": "node --test test/lab.test.mjs",
